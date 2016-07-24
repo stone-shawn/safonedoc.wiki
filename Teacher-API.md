@@ -102,7 +102,7 @@
     - Host: 120.76.43.225:8081
 
 ##  3. 找回密码 ###
-    - URL：http://120.76.43.225:8081/bizServer/service/teacher/findPassword
+    - URL：http://120.76.43.225:8081/bizServer/service/teacher/renewPassword
     
     - 请求类型：POST
     
@@ -118,22 +118,29 @@
 <tr>
 <td>phone</td><td>手机号</td><td> N </td><td></td>
 </tr>
+<tr>
+<td>verify_code</td><td>短信验证码</td><td> N </td><td></td>
+</tr>
+<tr>
+<td>new_password</td><td>新密码</td><td> N </td><td></td>
+</tr>
 </tbody>
 </table>
 
 ### - URL样例
-    http://120.76.43.225:8081/bizServer/service/teacher/findPassword
+    http://120.76.43.225:8081/bizServer/service/teacher/renewPassword
 
 ### - 参数格式
   {
-      "phone": "18811881188"
+      "phone": "18811881188",
+      "verify_code", "8899",
+      "new_password":"888888"
   }
   
 ### - 请求响应数据格式
   {
     "code":"200"
-    ,"message":"获取验证码成功"
-    ,"verify_code":"8188"
+    ,"message":"设置成功"
   }
 
 ##  4. 退出接口 ###
@@ -431,7 +438,10 @@
 </thead>
 <tbody>
 <tr>
-<td>studentIds</td><td>学生IDS</td><td> N </td><td>多选就是"1,2,3,4,5,6" 全选就是"all"</td>
+<td>parentIds</td><td>家长IDS</td><td> N </td><td>多选就是"1,2,3,4,5,6" 全选就是"all"</td>
+</tr>
+<tr>
+<td>title</td><td>通知标题</td><td> N </td><td>-</td>
 </tr>
 <tr>
 <td>content</td><td>通知内容</td><td> N </td><td>通知内容</td>
@@ -448,6 +458,7 @@
 ### - 参数格式
   {
     ,"studentIds":"1,2,3,4,5,6,7,8" //全选就是"all"
+    ,"title":"通知标题"
     ,"content":"下周停电放假"
     ,"link":"http://120.76.43.225:8081/download/test.zip"
   }
@@ -586,7 +597,10 @@
 <td>classId</td><td>班级ID</td><td> N </td><td></td>
 </tr>
 <tr>
-  <td>title</td><td>作业标题</td><td> Y </td><td>标题</td>
+  <td>title</td><td>作业标题</td><td> Y </td><td>总标题，比如周一数学作业</td>
+</tr>
+<tr>
+  <td>head</td><td>段落标题</td><td> Y </td><td>比如：计算题</td>
 </tr>
 <tr>
   <td>content</td><td>文字内容</td><td> Y </td><td>段落文字内容</td>
@@ -602,20 +616,21 @@
 
 ### - 参数格式
   {
+      "title", "周一数学作业"
       [
         {
-            "title":"作业标题1",
+            "head":"计算题",
             "content":"作业段落文字内容",
             "imageUrl":"http://120.76.43.225:8081/upload/images/zuoye1.jpg"
         },
         {
-            "title":"",
+            "head":"问答题",
             "content":"作业段落文字内容",
             "imageUrl":""
         },
       ]
   }
-  - 这相当于是一个段落一个段落的
+  - 这相当于是一个段落一个段落的，每个段落包括head,content,imageUrl,他们都可以为空
 
 ### - 请求响应数据格式
   {
