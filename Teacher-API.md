@@ -268,8 +268,10 @@
 </thead>
 <tbody>
 <tr>
-<td>grant_type</td><td>授权方式</td><td> refresh_token </td><td></td>
-<td>refresh_token</td><td></td><td> 之前保存到客户端的token </td><td></td>
+<td>grant_type</td><td>授权方式</td><td> N </td><td>固定值：refresh_token</td>
+</tr>
+<tr>
+<td>refresh_token</td><td></td><td> N </td><td>之前保存到客户端的refresh_token</td>
 </tr>
 
 </tbody>
@@ -295,7 +297,7 @@
   }
 
 ##  8. 获取已完成的考试接口 ###
-    - URL：http://120.76.43.225:8081/bizServer/service/teacher/examin/list
+    - URL：http://120.76.43.225:8081/bizServer/service/teacher/examins
     
     - 请求类型：GET
     
@@ -318,7 +320,7 @@
 </table>
 
 ### - URL样例
-    http://120.76.43.225:8081/bizServer/service/teacher/examin/list?state=finish&page=1&pageSize=10
+    http://120.76.43.225:8081/bizServer/service/teacher/examins?state=finish&page=1&pageSize=10
 
 ### - 请求响应数据格式
 {
@@ -348,29 +350,304 @@
 </thead>
 <tbody>
 <tr>
-<td>examinId</td><td>授权方式</td><td> refresh_token </td><td></td>
-<td>refresh_token</td><td></td><td> 之前保存到客户端的token </td><td></td>
+<td>examinId</td><td>考试ID</td><td> N </td><td></td>
 </tr>
-
+<tr>
+<td>studentId</td><td>学生ID</td><td> N </td><td></td>
+</tr>
+<tr>
+<td>score</td><td>分数</td><td> N </td><td></td>
+</tr>
 </tbody>
 </table>
 
 ### - URL样例
-    http://120.76.43.225:8081/bizServer/service/teacher/oauth/token
+    http://120.76.43.225:8081/bizServer/service/teacher/examin/addResult
 
 ### - 参数格式
   {
-      "grant_type":"refresh_token",
-      'refresh_token':"7fd15938c823cf58e78019bea2af142f9449696a"
+    "examinId":"1"
+    ,"studentId":"100"
+    ,"score":"99"
   }
 
 ### - 请求响应数据格式
   {
     "code":"200"
-    ,"message":"重新获取token"
-    ,"access_token":"12312321312sdfsdfdsfds",
-    ,"expires_in": 259200,
-    ,"token_type": "Bearer"
-    ,"refresh_token":"zcasdcsdfasdfdsfds123213sadsadsad"
+    ,"message":"登录成绩成功"
   }
 
+##  10. 考评接口 ###
+    - URL：http://120.76.43.225:8081/bizServer/service/teacher/judge
+    
+    - 请求类型：POST
+    - Content-Type:application/json;charset=utf-8
+    - 其他说明：
+    
+
+### - 请求参数
+<table>
+<thead>
+<th>参数 </th><th> 参数名称</th><th> 允许为空</th><th> 参数说明</th>
+</thead>
+<tbody>
+<tr>
+<td>studentId</td><td>学生ID</td><td> N </td><td></td>
+</tr>
+<tr>
+<td>comment</td><td>评价</td><td> N </td><td>文本评价内容</td>
+</tr>
+</tbody>
+</table>
+
+### - URL样例
+    http://120.76.43.225:8081/bizServer/service/teacher/judge
+
+### - 参数格式
+  {
+    ,"studentId":"100"
+    ,"comment":"学习努力，听话，上课爱睡觉"
+  }
+
+### - 请求响应数据格式
+  {
+    "code":"200"
+    ,"message":"考评成功"
+  }
+
+
+##  11. 发送通知接口 ###
+    - URL：http://120.76.43.225:8081/bizServer/service/teacher/notice
+    
+    - 请求类型：POST
+    - Content-Type:application/json;charset=utf-8
+    - 其他说明：
+    
+
+### - 请求参数
+<table>
+<thead>
+<th>参数 </th><th> 参数名称</th><th> 允许为空</th><th> 参数说明</th>
+</thead>
+<tbody>
+<tr>
+<td>studentIds</td><td>学生IDS</td><td> N </td><td>多选就是"1,2,3,4,5,6" 全选就是"all"</td>
+</tr>
+<tr>
+<td>content</td><td>通知内容</td><td> N </td><td>通知内容</td>
+</tr>
+<tr>
+<td>link</td><td>文件链接</td><td> N </td><td>文件链接</td>
+</tr>
+</tbody>
+</table>
+
+### - URL样例
+    http://120.76.43.225:8081/bizServer/service/teacher/notice
+
+### - 参数格式
+  {
+    ,"studentIds":"1,2,3,4,5,6,7,8" //全选就是"all"
+    ,"content":"下周停电放假"
+    ,"link":"http://120.76.43.225:8081/download/test.zip"
+  }
+
+### - 请求响应数据格式
+  {
+    "code":"200"
+    ,"message":"通知成功"
+  }
+
+##  12. 获取班级列表 ###
+    - URL：http://120.76.43.225:8081/bizServer/service/classes
+    
+    - 请求类型：GET
+    
+    - 其他说明：
+    
+### - 参数格式
+    page=1&pageSize=10
+<table>
+<thead>
+<th>参数 </th><th> 参数名称</th>
+</thead>
+<tbody>
+<tr>
+<td>code</td><td> 响应码,见Code说明</td>
+</tr>
+<tr>
+<td>list</td><td> 消息列表集合，见**消息对象**说明</td>
+</tr>
+</tbody>
+</table>
+
+### - URL样例
+    http://120.76.43.225:8081/bizServer/service/classes?page=1&pageSize=10
+
+### - 请求响应数据格式
+{
+    "code": "200",
+    "list": [
+        {
+            "classId": "1",
+            "className": "班级名称"
+        }
+    ]
+}
+
+##  13. 获取学生接口 ###
+    - URL：http://120.76.43.225:8081/bizServer/service/students
+    
+    - 请求类型：GET
+    
+    - 其他说明：
+    
+### - 参数格式
+    page=1&pageSize=10
+<table>
+<thead>
+<th>参数 </th><th> 参数名称</th>
+</thead>
+<tbody>
+<tr>
+<td>code</td><td> 响应码,见Code说明</td>
+</tr>
+<tr>
+<td>list</td><td> 消息列表集合，见**消息对象**说明</td>
+</tr>
+</tbody>
+</table>
+
+### - URL样例
+    http://120.76.43.225:8081/bizServer/service/students?page=1&pageSize=10
+
+### - 请求响应数据格式
+{
+    "code": "200",
+    "list": [
+        {
+            "studentId": "100",
+            "classId": "2",
+            "studentName": "李雷"
+        }
+    ]
+}
+
+##  14. 获取学生定位接口 ###
+    - URL：http://120.76.43.225:8081/bizServer/service/studentLocation
+    
+    - 请求类型：GET
+    
+    - 其他说明：
+    
+### - 参数格式
+    studentId=1
+<table>
+<thead>
+<th>参数 </th><th> 参数名称</th>
+</thead>
+<tbody>
+<tr>
+<td>code</td><td> 响应码,见Code说明</td>
+</tr>
+<tr>
+<td>list</td><td> 消息列表集合，见**消息对象**说明</td>
+</tr>
+</tbody>
+</table>
+
+### - URL样例
+    http://120.76.43.225:8081/bizServer/service/studentLocation?studentId=100
+
+### - 请求响应数据格式
+{
+    "code": "200",
+    "location": {
+        "lat":"123.23123123",
+        "lon":"123.23123123"
+    }
+}
+
+##  15. 发作业接口 ###
+    - URL：http://120.76.43.225:8081/bizServer/service/teacher/sendHomework
+    
+    - 请求类型：POST
+    - Content-Type:application/json;charset=utf-8
+    - 其他说明：
+    
+
+### - 请求参数
+<table>
+<thead>
+<th>参数 </th><th> 参数名称</th><th> 允许为空</th><th> 参数说明</th>
+</thead>
+<tbody>
+<tr>
+<td>classId</td><td>班级ID</td><td> N </td><td></td>
+</tr>
+<tr>
+  <td>title</td><td>作业标题</td><td> Y </td><td>标题</td>
+</tr>
+<tr>
+  <td>content</td><td>文字内容</td><td> Y </td><td>段落文字内容</td>
+</tr>
+<tr>
+  <td>imageUrl</td><td>图片链接</td><td> Y </td><td>图片链接</td>
+</tr>
+</tbody>
+</table>
+
+### - URL样例
+    http://120.76.43.225:8081/bizServer/service/teacher/sendHomework
+
+### - 参数格式
+  {
+      [
+        {
+            "title":"作业标题1",
+            "content":"作业段落文字内容",
+            "imageUrl":"http://120.76.43.225:8081/upload/images/zuoye1.jpg"
+        },
+        {
+            "title":"",
+            "content":"作业段落文字内容",
+            "imageUrl":""
+        },
+      ]
+  }
+  - 这相当于是一个段落一个段落的
+
+### - 请求响应数据格式
+  {
+    "code":"200"
+    ,"message":"发送作业成功"
+  }
+
+
+##  16. 上传图片接口
+    - URL：http://120.76.43.225:8081/bizServer/service/teacher/uploadPic
+    
+    - 请求类型：POST
+    
+    - 其他说明：
+      - Form表单需指定multipart/form-data
+    
+
+### - 请求参数
+
+<table>
+<thead>
+<th>参数</th> <th>参数名称</th> <th>允许为空</th><th>参数说明</th>
+</thead>
+<tbody>
+<tr>
+<td>file</td><td>图片数据</td><td> N </td><td></td>
+</tr>
+</table>
+
+### - 请求响应数据格式
+  {
+    "code":"200"
+    ,"message":""
+    ,"path":"http://120.76.43.225:8081/teacher/upload/images/20160616164405322.jpg"
+  }
