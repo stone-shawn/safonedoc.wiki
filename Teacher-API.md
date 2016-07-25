@@ -96,7 +96,7 @@
     ,"refresh_token":"7fd15938c823cf58e78019bea2af142f9449696a"
   }
 
-## 客户端保存refresh_token,并在其他需要的接口中将access_token放到header里 ###
+### 客户端保存access_token和refresh_token,并在其他需要的接口中将access_token放到header里 ###
     - Authorization: Bearer qweqweasdasd1231238shdgsdh
     - Connection: keep-alive
     - Host: www.safphone.com:8081
