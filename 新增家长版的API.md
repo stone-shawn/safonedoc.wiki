@@ -1,5 +1,5 @@
 ##  1. 获取班级列表 ###
-    - URL：http://120.76.43.225:8081/bizServer/service/classes
+    - URL：http://www.safphone.com:8081/bizServer/service/classes
     
     - 请求类型：GET
     
@@ -22,7 +22,7 @@
 </table>
 
 ### - URL样例
-    http://120.76.43.225:8081/bizServer/service/classes?schoolId=6&page=1&pageSize=10
+    http://www.safphone.com:8081/bizServer/service/classes?schoolId=6&page=1&pageSize=10
 
 ### - 请求响应数据格式
 {
@@ -36,7 +36,7 @@
 }
 
 ##  2. 加入班级接口 ###
-    - URL：http://120.76.43.225:8081/bizServer/service/class/join
+    - URL：http://www.safphone.com:8081/bizServer/service/class/join
     
     - 请求类型：POST
     - Content-Type:application/json;charset=utf-8
@@ -59,14 +59,14 @@
 </table>
 
 ### - URL样例
-    http://120.76.43.225:8081/bizServer/service/class/join
+    http://www.safphone.com:8081/bizServer/service/class/join
 
 ### - 参数格式
   {
-    ,"classId":"100"
-    ,"imei":"123123123213213123"
+    ,"classId":"100",
+    ,"studentId":"8"
   }
-
+  - 如果imei为空，那最好不用了，因为studentId是唯一的，用学号也可能有问题，因为不同学校可能有相同学号
 ### - 请求响应数据格式
   {
     "code":"200"
@@ -75,14 +75,15 @@
 
 
 ##  3. 查询成绩接口 ###
-    - URL：http://120.76.43.225:8081/bizServer/service/search/score
+    - URL：http://www.safphone.com:8081/bizServer/service/search/score
     
     - 请求类型：GET
     
     - 其他说明：
     
 ### - 参数格式
-    studentName=李雷&examinName=期中考试&&page=1&pageSize=10&imei=135265354875
+    studentId=8&examinName=期中考试&page=1&pageSize=10
+
 <table>
 <thead>
 <th>参数 </th><th> 参数名称</th>
@@ -98,7 +99,7 @@
 </table>
 
 ### - URL样例
-    http://120.76.43.225:8081/bizServer/service/search/score?studentName=李雷&examinName=期中考试&&page=1&pageSize=10&imei=135265354875
+    http://www.safphone.com:8081/bizServer/service/search/score?studentId=8&examinName=期中考试&page=1&pageSize=10
 
 ### - 请求响应数据格式
 {
@@ -124,7 +125,7 @@
 }
 
 ##  4. 查询考评接口 ###
-    - URL：http://120.76.43.225:8081/bizServer/service/search/judge
+    - URL：http://www.safphone.com:8081/bizServer/service/search/judge
     
     - 请求类型：GET
     
@@ -147,7 +148,7 @@
 </table>
 
 ### - URL样例
-    http://120.76.43.225:8081/bizServer/service/search/judge?studentName=李雷&&page=1&pageSize=10&imei=135265354875
+    http://www.safphone.com:8081/bizServer/service/search/judge?studentName=李雷&&page=1&pageSize=10&imei=135265354875
 
 ### - 请求响应数据格式
 {
@@ -174,7 +175,7 @@
 
 
 ##  4. 查询通知接口 ###
-    - URL：http://120.76.43.225:8081/bizServer/service/search/notice
+    - URL：http://www.safphone.com:8081/bizServer/service/search/notice
     
     - 请求类型：GET
     
@@ -197,7 +198,7 @@
 </table>
 
 ### - URL样例
-    http://120.76.43.225:8081/bizServer/service/search/notice?page=1&pageSize=10&imei=135265354875
+    http://www.safphone.com:8081/bizServer/service/search/notice?page=1&pageSize=10&imei=135265354875
 
 ### - 请求响应数据格式
 {
@@ -207,7 +208,7 @@
             "noticeId": "100",
             "title": "下周放假",
             "content": "下周停电了，放假了",
-            "link": "http://120.76.43.225:8081/download/test.zip",
+            "link": "http://www.safphone.com:8081/download/test.zip",
             "noticeTime": "2016-07-26 09:00:00",
             "is_read": false 
         },
@@ -215,7 +216,7 @@
             "noticeId": "101",
             "title": "家长会",
             "content": "下下周家长会",
-            "link": "http://120.76.43.225:8081/download/test.docx",
+            "link": "http://www.safphone.com:8081/download/test.docx",
             "noticeTime": "2016-07-21 09:00:00",
             "is_read": true 
         }
@@ -223,14 +224,14 @@
 }
 
 ##  5. 查询作业接口 ###
-    - URL：http://120.76.43.225:8081/bizServer/service/search/homework
+    - URL：http://www.safphone.com:8081/bizServer/service/search/homework
     
     - 请求类型：GET
     
     - 其他说明：
     
 ### - 参数格式
-    page=1&pageSize=10&imei=135265354875
+    studentId=8&page=1&pageSize=10
 <table>
 <thead>
 <th>参数 </th><th> 参数名称</th>
@@ -246,7 +247,7 @@
 </table>
 
 ### - URL样例
-    http://120.76.43.225:8081/bizServer/service/search/homework?page=1&pageSize=10&imei=135265354875
+    http://www.safphone.com:8081/bizServer/service/search/homework?studentId=8&page=1&pageSize=10
 
 ### - 请求响应数据格式
 {
@@ -255,13 +256,13 @@
         {
             "homeworkId": "100",
             "title": "周一数学作业",
-            "detailUrl": "http://120.76.43.225:8081/homework/100", //一张html页面，用webView显示
+            "detailUrl": "http://www.safphone.com:8081/homework/100", //一张html页面，用webView显示
             "createTime": "2016-07-26 09:00:00",  //发布作业时间
         },
         {
             "homeworkId": "102",
             "title": "周二数学作业",
-            "detailUrl": "http://120.76.43.225:8081/homework/102",
+            "detailUrl": "http://www.safphone.com:8081/homework/102",
             "createTime": "2016-07-22 09:00:00",  //发布作业时间
         }
     ]
@@ -269,7 +270,7 @@
 
 
 ##  6. 注册接口 ###
-    - URL：http://120.76.43.225:8081/bizServer/service/parent/register
+    - URL：http://www.safphone.com:8081/bizServer/service/parent/register
     
     - 请求类型：POST
     - Content-Type:application/json;charset=utf-8
@@ -298,7 +299,7 @@
 </table>
 
 ### - URL样例
-    http://120.76.43.225:8081/bizServer/service/parent/register
+    http://www.safphone.com:8081/bizServer/service/parent/register
 
 ### - 参数格式
   {
@@ -315,7 +316,7 @@
   }
 
 ##  7. 发送手机短信验证码 ###
-    - URL：http://120.76.43.225:8081/bizServer/service/sms/sendCode
+    - URL：http://www.safphone.com:8081/bizServer/service/sms/sendCode
     
     - 请求类型：POST
     - Content-Type:application/json;charset=utf-8
@@ -338,7 +339,7 @@
 </table>
 
 ### - URL样例
-    http://120.76.43.225:8081/bizServer/service/sms/sendCode
+    http://www.safphone.com:8081/bizServer/service/sms/sendCode
 
 ### - 参数格式
   {
@@ -355,7 +356,7 @@
 
 
 ##  8. 密码找回接口 ###
-    - URL：http://120.76.43.225:8081/bizServer/service/parent/renewPassword
+    - URL：http://www.safphone.com:8081/bizServer/service/parent/renewPassword
     
     - 请求类型：POST
     - Content-Type:application/json;charset=utf-8
@@ -382,7 +383,7 @@
 </table>
 
 ### - URL样例
-    http://120.76.43.225:8081/bizServer/service/parent/renewPassword
+    http://www.safphone.com:8081/bizServer/service/parent/renewPassword
 
 ### - 参数格式
   {
@@ -399,7 +400,7 @@
 
 
 ##  9. 登录 ###
-    - URL：http://120.76.43.225:8081/bizServer/service/parent/oauth/token
+    - URL：http://www.safphone.com:8081/bizServer/service/parent/oauth/token
     
     - 请求类型：POST
     - 其他说明：
@@ -423,7 +424,7 @@
 
 
 ### - URL样例
-    http://120.76.43.225:8081/bizServer/service/parent/oauth/token
+    http://www.safphone.com:8081/bizServer/service/parent/oauth/token
 
 ### - 参数格式
   {
@@ -444,11 +445,11 @@
 ## 客户端保存refresh_token,并在其他需要的接口中将access_token放到header里，比如绑定学生机接口 ###
     - Authorization: Bearer qweqweasdasd1231238shdgsdh
     - Connection: keep-alive
-    - Host: 120.76.43.225:8081
+    - Host: www.safphone.com:8081
 
 
 ##  10. 绑定学生机 ###
-    - URL：http://120.76.43.225:8081/bizServer/service/parent/bindChild
+    - URL：http://www.safphone.com:8081/bizServer/service/parent/bindChild
     
     - 请求类型：POST
     - Content-Type:application/json;charset=utf-8
@@ -468,7 +469,7 @@
 </table>
 
 ### - URL样例
-    http://120.76.43.225:8081/bizServer/service/parent/bindChild
+    http://www.safphone.com:8081/bizServer/service/parent/bindChild
 
 ### - 参数格式
   {
