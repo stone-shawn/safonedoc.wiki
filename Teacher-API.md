@@ -23,7 +23,7 @@
 </table>
 
 ##  1. 安卓版本检测接口 ###
-    - URL：http://120.76.43.225:8081/bizServer/service/common/checkTeacherVersion
+    - URL：http://www.safphone.com:8081/bizServer/service/common/checkTeacherVersion
     
     - 请求类型：GET
     
@@ -44,14 +44,14 @@
 </table>
 
 ### - URL样例
-    http://120.76.43.225:8081/bizServer/service/common/checkTeacherVersion
+    http://www.safphone.com:8081/bizServer/service/common/checkTeacherVersion
   
   
 ### - 请求响应数据格式
   {"code":"200","downloadUrl":"http://www.safphone.com:8081/download/teacher_version_4.apk ","version":"4"}
 
 ##  2. 登录接口(获取token,开发时间问题暂时把过期时间设置很长) ###
-    - URL：http://120.76.43.225:8081/bizServer/service/oauth/token
+    - URL：http://www.safphone.com:8081/bizServer/service/oauth/token
     
     - 请求类型：POST
     
@@ -77,7 +77,7 @@
 </table>
 
 ### - URL样例
-    http://120.76.43.225:8081/bizServer/service/teacher/oauth/token
+    http://www.safphone.com:8081/bizServer/service/teacher/oauth/token
 
 ### - 参数格式
   {
@@ -99,10 +99,10 @@
 ## 客户端保存refresh_token,并在其他需要的接口中将access_token放到header里 ###
     - Authorization: Bearer qweqweasdasd1231238shdgsdh
     - Connection: keep-alive
-    - Host: 120.76.43.225:8081
+    - Host: www.safphone.com:8081
 
 ##  3. 找回密码 ###
-    - URL：http://120.76.43.225:8081/bizServer/service/teacher/renewPassword
+    - URL：http://www.safphone.com:8081/bizServer/service/teacher/renewPassword
     
     - 请求类型：POST
     
@@ -128,7 +128,7 @@
 </table>
 
 ### - URL样例
-    http://120.76.43.225:8081/bizServer/service/teacher/renewPassword
+    http://www.safphone.com:8081/bizServer/service/teacher/renewPassword
 
 ### - 参数格式
   {
@@ -144,7 +144,7 @@
   }
 
 ##  4. 退出接口 ###
-    - URL：http://120.76.43.225:8081/bizServer/service/teacher/logout
+    - URL：http://www.safphone.com:8081/bizServer/service/teacher/logout
     
     - 请求类型：GET
     
@@ -164,7 +164,7 @@
 </table>
 
 ### - URL样例
-    http://120.76.43.225:8081/bizServer/service/teacher/logout
+    http://www.safphone.com:8081/bizServer/service/teacher/logout
 
 ### - 参数格式
 
@@ -176,7 +176,7 @@
   }
 
 ##  5. 修改资料 ###
-    - URL：http://120.76.43.225:8081/bizServer/service/teacher/editProfile
+    - URL：http://www.safphone.com:8081/bizServer/service/teacher/editProfile
     
     - 请求类型：POST
     
@@ -202,7 +202,7 @@
 </table>
 
 ### - URL样例
-    http://120.76.43.225:8081/bizServer/service/teacher/editProfile
+    http://www.safphone.com:8081/bizServer/service/teacher/editProfile
 
 ### - 参数格式
   {
@@ -218,50 +218,9 @@
   }
 
 
-##  6. 获取权限接口 ###
-    - URL：http://120.76.43.225:8081/bizServer/service/teacher/getPermission
-    
-    - 请求类型：GET
-    
-    - 其他说明：
-    
 
-### - 请求参数
-<table>
-<thead>
-<th>参数 </th><th> 参数名称</th><th> 允许为空</th><th> 参数说明</th>
-</thead>
-<tbody>
-<tr>
-<td>real_name</td><td>姓名</td><td> N </td><td></td>
-</tr>
-<tr>
-<td>gender</td><td>性别</td><td> N </td><td>1：男, 2:女</td>
-</tr>
-<tr>
-<td>subject</td><td>科目</td><td> N </td><td>会提供对应的list hash map,比如：1:语文,2:数学,3:历史</td>
-</tr>
-</tbody>
-</table>
-
-### - URL样例
-    http://120.76.43.225:8081/bizServer/service/teacher/editProfile
-
-### - 参数格式
-  {
-      "real_name": "袁腾飞",
-      "gender": "1",
-      "subject":"3"
-  }
-  
-### - 请求响应数据格式
-  {
-    "code":"200"
-    ,"message":"修改资料成功"
-  }
-
-##  7. 重新获取token(可以暂时不用) ###
-    - URL：http://120.76.43.225:8081/bizServer/service/teacher/oauth/token
+##  6. 重新获取token(可以暂时不用) ###
+    - URL：http://www.safphone.com:8081/bizServer/service/teacher/oauth/token
     
     - 请求类型：POST
     
@@ -285,7 +244,7 @@
 </table>
 
 ### - URL样例
-    http://120.76.43.225:8081/bizServer/service/teacher/oauth/token
+    http://www.safphone.com:8081/bizServer/service/teacher/oauth/token
 
 ### - 参数格式
   {
@@ -303,8 +262,8 @@
     ,"refresh_token":"zcasdcsdfasdfdsfds123213sadsadsad"
   }
 
-##  8. 获取已完成的考试接口 ###
-    - URL：http://120.76.43.225:8081/bizServer/service/teacher/examins
+##  7. 获取已完成的考试接口 ###
+    - URL：http://www.safphone.com:8081/bizServer/service/teacher/examins
     
     - 请求类型：GET
     
@@ -327,7 +286,7 @@
 </table>
 
 ### - URL样例
-    http://120.76.43.225:8081/bizServer/service/teacher/examins?state=finish&page=1&pageSize=10
+    http://www.safphone.com:8081/bizServer/service/teacher/examins?state=finish&page=1&pageSize=10
 
 ### - 请求响应数据格式
 {
@@ -342,8 +301,8 @@
     ]
 }
 
-##  9. 登录成绩接口 ###
-    - URL：http://120.76.43.225:8081/bizServer/service/teacher/examin/addResult
+##  8. 登录成绩接口 ###
+    - URL：http://www.safphone.com:8081/bizServer/service/teacher/examin/addResult
     
     - 请求类型：POST
     - Content-Type:application/json;charset=utf-8
@@ -369,7 +328,7 @@
 </table>
 
 ### - URL样例
-    http://120.76.43.225:8081/bizServer/service/teacher/examin/addResult
+    http://www.safphone.com:8081/bizServer/service/teacher/examin/addResult
 
 ### - 参数格式
   {
@@ -384,8 +343,8 @@
     ,"message":"登录成绩成功"
   }
 
-##  10. 考评接口 ###
-    - URL：http://120.76.43.225:8081/bizServer/service/teacher/judge
+##  9. 考评接口 ###
+    - URL：http://www.safphone.com:8081/bizServer/service/teacher/judge
     
     - 请求类型：POST
     - Content-Type:application/json;charset=utf-8
@@ -408,7 +367,7 @@
 </table>
 
 ### - URL样例
-    http://120.76.43.225:8081/bizServer/service/teacher/judge
+    http://www.safphone.com:8081/bizServer/service/teacher/judge
 
 ### - 参数格式
   {
@@ -423,8 +382,8 @@
   }
 
 
-##  11. 发送通知接口 ###
-    - URL：http://120.76.43.225:8081/bizServer/service/teacher/notice
+##  10. 发送通知接口 ###
+    - URL：http://www.safphone.com:8081/bizServer/service/teacher/notice
     
     - 请求类型：POST
     - Content-Type:application/json;charset=utf-8
@@ -453,14 +412,14 @@
 </table>
 
 ### - URL样例
-    http://120.76.43.225:8081/bizServer/service/teacher/notice
+    http://www.safphone.com:8081/bizServer/service/teacher/notice
 
 ### - 参数格式
   {
     ,"studentIds":"1,2,3,4,5,6,7,8" //全选就是"all"
     ,"title":"通知标题"
     ,"content":"下周停电放假"
-    ,"link":"http://120.76.43.225:8081/download/test.zip"
+    ,"link":"http://www.safphone.com:8081/download/test.zip"
   }
 
 ### - 请求响应数据格式
@@ -469,8 +428,8 @@
     ,"message":"通知成功"
   }
 
-##  12. 获取班级列表 ###
-    - URL：http://120.76.43.225:8081/bizServer/service/classes
+##  11. 获取班级列表 ###
+    - URL：http://www.safphone.com:8081/bizServer/service/classes
     
     - 请求类型：GET
     
@@ -493,7 +452,7 @@
 </table>
 
 ### - URL样例
-    http://120.76.43.225:8081/bizServer/service/classes?page=1&pageSize=10
+    http://www.safphone.com:8081/bizServer/service/classes?page=1&pageSize=10
 
 ### - 请求响应数据格式
 {
@@ -506,8 +465,8 @@
     ]
 }
 
-##  13. 获取学生接口 ###
-    - URL：http://120.76.43.225:8081/bizServer/service/students
+##  12. 获取学生接口 ###
+    - URL：http://www.safphone.com:8081/bizServer/service/students
     
     - 请求类型：GET
     
@@ -530,7 +489,7 @@
 </table>
 
 ### - URL样例
-    http://120.76.43.225:8081/bizServer/service/students?page=1&pageSize=10
+    http://www.safphone.com:8081/bizServer/service/students?page=1&pageSize=10
 
 ### - 请求响应数据格式
 {
@@ -544,8 +503,8 @@
     ]
 }
 
-##  14. 获取学生定位接口 ###
-    - URL：http://120.76.43.225:8081/bizServer/service/studentLocation
+##  13. 获取学生定位接口 ###
+    - URL：http://www.safphone.com:8081/bizServer/service/studentLocation
     
     - 请求类型：GET
     
@@ -568,19 +527,22 @@
 </table>
 
 ### - URL样例
-    http://120.76.43.225:8081/bizServer/service/studentLocation?studentId=100
+    http://www.safphone.com:8081/bizServer/service/studentLocation?studentId=100
 
 ### - 请求响应数据格式
 {
     "code": "200",
     "location": {
         "lat":"123.23123123",
-        "lon":"123.23123123"
+        "lon":"126.23123123",
+        "type":"1",
+        "address":"重庆南坪大街",
+        "time":"2016-08-20 10:45:45"
     }
 }
 
-##  15. 发作业接口 ###
-    - URL：http://120.76.43.225:8081/bizServer/service/teacher/sendHomework
+##  14. 发作业接口 ###
+    - URL：http://www.safphone.com:8081/bizServer/service/teacher/sendHomework
     
     - 请求类型：POST
     - Content-Type:application/json;charset=utf-8
@@ -612,7 +574,7 @@
 </table>
 
 ### - URL样例
-    http://120.76.43.225:8081/bizServer/service/teacher/sendHomework
+    http://www.safphone.com:8081/bizServer/service/teacher/sendHomework
 
 ### - 参数格式
   {
@@ -621,7 +583,7 @@
         {
             "head":"计算题",
             "content":"作业段落文字内容",
-            "imageUrl":"http://120.76.43.225:8081/upload/images/zuoye1.jpg"
+            "imageUrl":"http://www.safphone.com:8081/upload/images/zuoye1.jpg"
         },
         {
             "head":"问答题",
@@ -639,8 +601,8 @@
   }
 
 
-##  16. 上传图片接口
-    - URL：http://120.76.43.225:8081/bizServer/service/teacher/uploadPic
+##  15. 上传图片接口
+    - URL：http://www.safphone.com:8081/bizServer/service/teacher/uploadPic
     
     - 请求类型：POST
     
@@ -664,5 +626,5 @@
   {
     "code":"200"
     ,"message":""
-    ,"path":"http://120.76.43.225:8081/teacher/upload/images/20160616164405322.jpg"
+    ,"path":"http://www.safphone.com:8081/teacher/upload/images/20160616164405322.jpg"
   }
