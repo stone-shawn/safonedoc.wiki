@@ -232,3 +232,78 @@
         }
     ]
 }
+
+##  6. 获取班级列表 ###
+    - URL：http://www.safphone.com:8806/teacherapi/school/classes
+    
+    - 请求类型：GET
+    
+    - 其他说明：
+    
+### - 参数格式
+    page=1&pageSize=10
+<table>
+<thead>
+<th>参数 </th><th> 参数名称</th>
+</thead>
+<tbody>
+<tr>
+<td>code</td><td> 响应码,见Code说明</td>
+</tr>
+<tr>
+<td>list</td><td> 消息列表集合，见**消息对象**说明</td>
+</tr>
+</tbody>
+</table>
+
+### - URL样例
+   http://www.safphone.com:8806/teacherapi/school/classes?page=1&pageSize=10
+
+### - 请求响应数据格式
+{
+    "code": "200",
+    "list": [
+        {
+            "classId": "1",
+            "className": "班级名称"
+        }
+    ]
+}
+
+##  7. 获取学生定位接口 ###
+    - URL：http://safphone.com:8806/teacherapi/student/location
+    
+    - 请求类型：GET
+    
+    - 其他说明：
+    
+### - 参数格式
+    imei=863879020118900
+<table>
+<thead>
+<th>参数 </th><th> 参数名称</th>
+</thead>
+<tbody>
+<tr>
+<td>code</td><td> 响应码,见Code说明</td>
+</tr>
+<tr>
+<td>list</td><td> 消息列表集合，见**消息对象**说明</td>
+</tr>
+</tbody>
+</table>
+
+### - URL样例
+    http://safphone.com:8806/teacherapi/student/location?imei=863879020118900
+
+### - 请求响应数据格式
+{
+    "code": "200",
+    "location": {
+      "lat":"29.5263279",
+      "lon":"106.5779826",
+      "type":"0",
+      "address":"\u91cd\u5e86\u5e02\u5357\u5cb8\u533a\u5357\u576a\u9547\u5eb7\u5fb7\u56fd\u4f1a\u5c71",
+      "time":"2016-01-23 17:57:18"
+    }
+}
