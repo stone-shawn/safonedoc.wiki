@@ -271,7 +271,7 @@
 }
 
 ##  7. 获取学生定位接口 ###
-    - URL：http://safphone.com:8806/teacherapi/student/location
+    - URL：http://www.safphone.com:8806/teacherapi/student/location
     
     - 请求类型：GET
     
@@ -294,7 +294,7 @@
 </table>
 
 ### - URL样例
-    http://safphone.com:8806/teacherapi/student/location?imei=863879020118900
+    http://www.safphone.com:8806/teacherapi/student/location?imei=863879020118900
 
 ### - 请求响应数据格式
 {
@@ -309,7 +309,7 @@
 }
 
 ##  8. 获取学生列表接口 ###
-    - URL：http://safphone.com:8806/teacherapi/student/getList
+    - URL：http://www.safphone.com:8806/teacherapi/student/getList
     
     - 请求类型：GET
     
@@ -332,7 +332,7 @@
 </table>
 
 ### - URL样例
-    http://safphone.com:8806/teacherapi/student/getList?schoolId=601803&classId=601806&page=1&pageSize=2
+    http://www.safphone.com:8806/teacherapi/student/getList?schoolId=601803&classId=601806&page=1&pageSize=2
 
 ### - 请求响应数据格式
 {"code":200,"message":"\u83b7\u53d6\u5b66\u751f\u6210\u529f","list":[{"studentId":"1006","phone":"18423468360","schoolId":"1","schoolName":"\u5185\u6c5f\u4e00\u4e2d","classId":"1","className":"\u4e09\u5e74\u4e8c\u73ed","imei":"869884020010093","realName":"\u5c0f\u660e","sex":"1"},{"studentId":"1005","phone":"18423468376","schoolId":"1","schoolName":"\u5185\u6c5f\u4e00\u4e2d","classId":"1","className":"\u4e09\u5e74\u4e8c\u73ed","imei":"869884020010077","realName":"\u97e9\u6885\u6885","sex":"2"},{"studentId":"1004","phone":"18306045740","schoolId":"1","schoolName":"\u5185\u6c5f\u4e00\u4e2d","classId":"1","className":"\u4e09\u5e74\u4e8c\u73ed","imei":"869884020009640","realName":"\u674e\u96f7","sex":"1"},{"studentId":"1003","phone":"18423468360","schoolId":"1","schoolName":"\u5185\u6c5f\u4e00\u4e2d","classId":"1","className":"\u4e09\u5e74\u4e8c\u73ed","imei":"869884020010093","realName":"\u5c0f\u660e","sex":"1"},{"studentId":"1002","phone":"18423468376","schoolId":"1","schoolName":"\u5185\u6c5f\u4e00\u4e2d","classId":"1","className":"\u4e09\u5e74\u4e8c\u73ed","imei":"869884020010077","realName":"\u97e9\u6885\u6885","sex":"2"},{"studentId":"1001","phone":"18306045740","schoolId":"1","schoolName":"\u5185\u6c5f\u4e00\u4e2d","classId":"1","className":"\u4e09\u5e74\u4e8c\u73ed","imei":"869884020009640","realName":"\u674e\u96f7","sex":"1"}]}
@@ -374,7 +374,7 @@
 {"code":200,"message":"\u901a\u8fc7\u6210\u529f"}
 
 ##  10. 登录成绩 ###
-    - URL：http://safphone.com:8806/teacherapi/teacher/logScore
+    - URL：http://www.safphone.com:8806/teacherapi/teacher/logScore
     
     - 请求类型：POST
     
@@ -399,7 +399,7 @@
 
 
 ### - URL样例
-    http://safphone.com:8806/teacherapi/teacher/logScore
+    http://www.safphone.com:8806/teacherapi/teacher/logScore
 
 ### - 参数格式
 {
@@ -411,8 +411,28 @@
 ### - 请求响应数据格式
 {"code":200,"message":"\u767b\u8bb0\u6210\u7ee9\u6210\u529f"}
 
+
 ##  11. 老师考评 ###
-    - URL：http://safphone.com:8806/teacherapi/teacher/commentStudent
+    - URL：http://www.safphone.com:8806/teacherapi/teacher/getCommentSubjects
+    
+    - 请求类型：POST
+    
+    - 其他说明：
+    
+### - 参数格式
+    classId=12626
+
+
+### - URL样例
+    http://www.safphone.com:8806/teacherapi/teacher/getCommentSubjects?classId=12626
+
+### - 请求响应数据格式
+{"code":200,"message":"\u83b7\u53d6\u8003\u8bc4\u9879\u76ee\u6210\u529f","list":[{"subjectId":"4","name":"2016\u4e0a\u534a\u671f\u671f\u4e2d\u8003\u8bd5"},{"subjectId":"5","name":"2016\u4e0a\u534a\u671f\u671f\u672b\u8003\u8bd5"},{"subjectId":"6","name":"\u601d\u60f3\u54c1\u5fb7"}]}
+
+###将subjectId应用到"老师考评"接口里
+
+##  12. 老师考评 ###
+    - URL：http://www.safphone.com:8806/teacherapi/teacher/commentStudent
     
     - 请求类型：POST
     
@@ -427,19 +447,27 @@
 <td>studentId</td><td>学生ID</td><td> N </td><td></td>
 </tr>
 <tr>
-<td>comment</td><td>评语文字内容</td><td> N </td><td></td>
+<td>subjectId</td><td>考评项目ID</td><td> N </td><td></td>
+</tr>
+<tr>
+<td>score</td><td>得分</td><td> N </td><td>1到5分，可以0.5分</td>
+</tr>
+<tr>
+<td>comment</td><td>评语文字内容</td><td> Y </td><td></td>
 </tr>
 </tbody>
 </table>
 
 
 ### - URL样例
-    http://safphone.com:8806/teacherapi/teacher/commentStudent
+    http://www.safphone.com:8806/teacherapi/teacher/commentStudent
 
 ### - 参数格式
 {
     "studentId":1003,
-    "comment":"这个娃娃还可以，上课认真"
+    "subjectId":5,
+    "score":3.5,
+    "comment":"这个娃娃还可以，就是有点爱睡觉"
 }
 
 ### - 请求响应数据格式
