@@ -399,13 +399,47 @@
 
 
 ### - URL样例
-    http://www.safphone.com:8806/teacherapi/teacher/approveParent
+    http://safphone.com:8806/teacherapi/teacher/logScore
 
 ### - 参数格式
 {
     "examinId":1001,
     "studentId":1003,
     "score":60
+}
+
+### - 请求响应数据格式
+{"code":200,"message":"\u767b\u8bb0\u6210\u7ee9\u6210\u529f"}
+
+##  11. 老师考评 ###
+    - URL：http://safphone.com:8806/teacherapi/teacher/commentStudent
+    
+    - 请求类型：POST
+    
+    - 其他说明：
+### - 请求参数
+<table>
+<thead>
+<th>参数 </th><th> 参数名称</th><th> 允许为空</th><th> 参数说明</th>
+</thead>
+<tbody>
+<tr>
+<td>studentId</td><td>学生ID</td><td> N </td><td></td>
+</tr>
+<tr>
+<td>comment</td><td>评语文字内容</td><td> N </td><td></td>
+</tr>
+</tbody>
+</table>
+
+
+### - URL样例
+    http://safphone.com:8806/teacherapi/teacher/commentStudent
+
+### - 参数格式
+{
+    "studentId":1003,
+    "comment":"这个娃娃还可以，上课认真"
 }
 
 ### - 请求响应数据格式
