@@ -373,3 +373,38 @@
 ### - 请求响应数据格式
 {"code":200,"message":"\u901a\u8fc7\u6210\u529f"}
 
+##  10. 登录成绩 ###
+    - URL：http://safphone.com:8806/teacherapi/teacher/logScore
+    
+    - 请求类型：POST
+    
+    - 其他说明：
+### - 请求参数
+<table>
+<thead>
+<th>参数 </th><th> 参数名称</th><th> 允许为空</th><th> 参数说明</th>
+</thead>
+<tbody>
+<tr>
+<td>examinId</td><td>考试ID</td><td> N </td><td></td>
+</tr>
+<tr>
+<td>studentId</td><td>学生ID</td><td> N </td><td></td>
+</tr>
+<tr>
+<td>score</td><td>分数</td><td> N </td><td></td>
+</tr>
+</tbody>
+</table>
+
+
+### - URL样例
+    http://www.safphone.com:8806/teacherapi/teacher/approveParent
+
+### - 参数格式
+{
+    "examinId":1001,
+    "studentId":1003,
+    "score":60
+}
+
