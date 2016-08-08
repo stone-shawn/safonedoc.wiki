@@ -1,7 +1,7 @@
 ## 整理后能使用的API文档说明
     - 版本：0.1
     - 更新说明：
-        - 20160808-版本0.1:
+        - 20160804-版本0.1:
 
 
 ##  统一定义说明       
@@ -519,3 +519,56 @@
 
 ### - 请求响应数据格式
 {"code":200,"message":"\u901a\u77e5\u6210\u529f"}
+
+
+##  14. 布置作业接口 ###
+    - URL：http://www.safphone.com:8806/teacherapi/teacher/sendHomeWork
+    - 请求类型：POST
+    
+    - 其他说明：
+### - 请求参数
+<table>
+<thead>
+<th>参数 </th><th> 参数名称</th><th> 允许为空</th><th> 参数说明</th>
+</thead>
+<tbody>
+<tr>
+<td>classId</td><td>班级ID</td><td> Y </td><td>可以为空，全选的时候要带上班级ID</td>
+</tr>
+<tr>
+<td>parentIds</td><td>家长的ID</td><td> Y </td><td>部分选择的时候，格式是"1001,1003,1002",使用英文逗号,当classId也有值得时候会以parentIds为主</td>
+</tr>
+<tr>
+<td>title</td><td>作业标题</td><td> N </td><td></td>
+</tr>
+<tr>
+<td>content</td><td>作业文字内容</td><td> Y </td><td>当没有下载链接的时候可以为空，也可以两者都有值</td>
+</tr>
+<tr>
+<td>imgUrl</td><td>作业图片链接</td><td> Y </td><td>可以为空</td>
+</tr>
+</tbody>
+</table>
+
+
+### - URL样例
+    http://www.safphone.com:8806/teacherapi/teacher/sendHomeWork
+
+### - 参数格式
+{
+    "classId":12626,
+    "title":"作业标题1",
+    "content":"作业内容，内容内容内容",
+    "imgUrl":"http://www.safphone.com:8806/files/img/111.jpg"
+}
+### 或者：
+{
+    "parentIds":"1001,1002,1003",
+    "title":"作业标题2",
+    "content":"作业内容，内容内容内容2222",
+    "imgUrl":"http://www.safphone.com:8806/files/img/11122.jpg"
+}
+
+
+### - 请求响应数据格式
+{"code":200,"message":"\u5e03\u7f6e\u4f5c\u4e1a\u6210\u529f"}
