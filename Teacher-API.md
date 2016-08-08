@@ -316,7 +316,7 @@
     - 其他说明：
     
 ### - 参数格式
-    schoolId=601803&classId=601806&page=1&pageSize=2
+    classId=601806&page=1&pageSize=2
 <table>
 <thead>
 <th>参数 </th><th> 参数名称</th>
@@ -332,7 +332,7 @@
 </table>
 
 ### - URL样例
-    http://www.safphone.com:8806/teacherapi/student/getList?schoolId=601803&classId=601806&page=1&pageSize=2
+    http://www.safphone.com:8806/teacherapi/student/getList?classId=601806&page=1&pageSize=2
 
 ### - 请求响应数据格式
 {"code":200,"message":"\u83b7\u53d6\u5b66\u751f\u6210\u529f","list":[{"studentId":"1006","phone":"18423468360","schoolId":"1","schoolName":"\u5185\u6c5f\u4e00\u4e2d","classId":"1","className":"\u4e09\u5e74\u4e8c\u73ed","imei":"869884020010093","realName":"\u5c0f\u660e","sex":"1"},{"studentId":"1005","phone":"18423468376","schoolId":"1","schoolName":"\u5185\u6c5f\u4e00\u4e2d","classId":"1","className":"\u4e09\u5e74\u4e8c\u73ed","imei":"869884020010077","realName":"\u97e9\u6885\u6885","sex":"2"},{"studentId":"1004","phone":"18306045740","schoolId":"1","schoolName":"\u5185\u6c5f\u4e00\u4e2d","classId":"1","className":"\u4e09\u5e74\u4e8c\u73ed","imei":"869884020009640","realName":"\u674e\u96f7","sex":"1"},{"studentId":"1003","phone":"18423468360","schoolId":"1","schoolName":"\u5185\u6c5f\u4e00\u4e2d","classId":"1","className":"\u4e09\u5e74\u4e8c\u73ed","imei":"869884020010093","realName":"\u5c0f\u660e","sex":"1"},{"studentId":"1002","phone":"18423468376","schoolId":"1","schoolName":"\u5185\u6c5f\u4e00\u4e2d","classId":"1","className":"\u4e09\u5e74\u4e8c\u73ed","imei":"869884020010077","realName":"\u97e9\u6885\u6885","sex":"2"},{"studentId":"1001","phone":"18306045740","schoolId":"1","schoolName":"\u5185\u6c5f\u4e00\u4e2d","classId":"1","className":"\u4e09\u5e74\u4e8c\u73ed","imei":"869884020009640","realName":"\u674e\u96f7","sex":"1"}]}
@@ -412,7 +412,7 @@
 {"code":200,"message":"\u767b\u8bb0\u6210\u7ee9\u6210\u529f"}
 
 
-##  11. 老师考评 ###
+##  11. 获取老师考评项目接口 ###
     - URL：http://www.safphone.com:8806/teacherapi/teacher/getCommentSubjects
     
     - 请求类型：POST
