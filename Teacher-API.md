@@ -218,7 +218,7 @@
 </table>
 
 ### - URL样例
-    http://www.safphone.com:8086/teacherapi/examin/items?state=finished&page=3&pageSize=5
+    http://www.safphone.com:8806/teacherapi/examin/items?state=finished&page=3&pageSize=5
 
 ### - 请求响应数据格式
 {
@@ -536,7 +536,7 @@
 <td>classId</td><td>班级ID</td><td> Y </td><td>可以为空，全选的时候要带上班级ID</td>
 </tr>
 <tr>
-<td>parentIds</td><td>家长的ID</td><td> Y </td><td>部分选择的时候，格式是"1001,1003,1002",使用英文逗号,当classId也有值得时候会以parentIds为主</td>
+<td>studentIds</td><td>学生的ID</td><td> Y </td><td>部分选择的时候，格式是"1001,1003,1002",使用英文逗号,当classId也有值得时候会以studentIds为主</td>
 </tr>
 <tr>
 <td>title</td><td>作业标题</td><td> N </td><td></td>
@@ -563,7 +563,7 @@
 }
 ### 或者：
 {
-    "parentIds":"1001,1002,1003",
+    "studentIds":"1001,1002,1003",
     "title":"作业标题2",
     "content":"作业内容，内容内容内容2222",
     "imgUrl":"http://www.safphone.com:8806/files/img/11122.jpg"
