@@ -195,7 +195,7 @@
 
 
  ##  5. 获取已完成的考试接口 ###
-    - URL：http://www.safphone.com:8086/teacherapi/examin/items?state=finished&page=3&pageSize=5
+    - URL：http://www.safphone.com:8806/teacherapi/examin/items?state=finished&page=3&pageSize=5
     
     - 请求类型：GET
     
