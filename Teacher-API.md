@@ -588,10 +588,19 @@
 <tbody>
 <tr>
 <td>pic1</td><td>图片文件file1</td><td> N </td><td>至少第一张不能为空</td>
+<tr>
 <td>pic2</td><td>图片文件file2</td><td> Y </td><td>可以为空</td>
+</tr>
+<tr>
 <td>pic3</td><td>图片文件file3</td><td> Y </td><td>可以为空</td>
+</tr>
+<tr>
 <td>pic4</td><td>图片文件file4</td><td> Y </td><td>可以为空</td>
+</tr>
+<tr>
 <td>pic5</td><td>图片文件file5</td><td> Y </td><td>可以为空</td>
+</tr>
+<tr>
 <td>pic6</td><td>图片文件file6</td><td> Y </td><td>可以为空</td>
 </tr>
 
