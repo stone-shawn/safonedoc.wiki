@@ -587,15 +587,20 @@
 </thead>
 <tbody>
 <tr>
-<td>pic</td><td>图片文件file</td><td> N </td><td></td>
+<td>pic1</td><td>图片文件file1</td><td> N </td><td>至少第一张不能为空</td>
+<td>pic2</td><td>图片文件file2</td><td> Y </td><td>可以为空</td>
+<td>pic3</td><td>图片文件file3</td><td> Y </td><td>可以为空</td>
+<td>pic4</td><td>图片文件file4</td><td> Y </td><td>可以为空</td>
+<td>pic5</td><td>图片文件file5</td><td> Y </td><td>可以为空</td>
+<td>pic6</td><td>图片文件file6</td><td> Y </td><td>可以为空</td>
 </tr>
 
 </tbody>
 </table>
-
+###可以再往后pic7、pic8...
 
 ### - URL样例
     http://www.safphone.com:8806/teacherapi/teacher/uploadPic
 
 ### - 请求响应数据格式
-{"code":200,"message":"\u4e0a\u4f20\u56fe\u7247\u6210\u529f","imgPath":"\/files\/images\/upload\/14709771925805.png"}
+{"code":200,"message":"\u6210\u529f\u4e0a\u4f203\u5f20\u56fe\u7247,\u5931\u8d250\u5f20","imgPaths":["\/files\/images\/upload\/14709843528499.png","\/files\/images\/upload\/14709843528966.png","\/files\/images\/upload\/14709843529008.png"]}
