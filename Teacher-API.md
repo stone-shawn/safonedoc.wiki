@@ -508,13 +508,13 @@
 {
     "classId":12626,
     "content":"下学期开学须知",
-    "fileUrl":"http://www.safphone.com:8806/files/xuzhi.doc"
+    "imgUrls":"/files/images/upload/14709771925805.png,/files/images/upload/14709771925803.png,/files/images/upload/14709771925111.png"
 }
 ### 或者：
 {
     "studentIds":"1001,1002,1003",
     "content":"下学期开学须知",
-    "fileUrl":"http://www.safphone.com:8806/files/xuzhi.doc"
+    "imgUrls":"/files/images/upload/14709771925805.png,/files/images/upload/14709771925803.png,/files/images/upload/14709771925111.png"
 }
 
 ### - 请求响应数据格式
@@ -545,7 +545,7 @@
 <td>content</td><td>作业文字内容</td><td> Y </td><td>当没有下载链接的时候可以为空，也可以两者都有值</td>
 </tr>
 <tr>
-<td>imgUrl</td><td>作业图片链接</td><td> Y </td><td>可以为空</td>
+<td>imgUrls</td><td>作业图片链接</td><td> Y </td><td>可以为空</td>
 </tr>
 </tbody>
 </table>
@@ -559,16 +559,43 @@
     "classId":12626,
     "title":"作业标题1",
     "content":"作业内容，内容内容内容",
-    "imgUrl":"http://www.safphone.com:8806/files/img/111.jpg"
+    "imgUrls":"/files/images/upload/14709771925805.png,/files/images/upload/14709771925803.png,/files/images/upload/14709771925111.png"
 }
+
 ### 或者：
 {
     "studentIds":"1001,1002,1003",
     "title":"作业标题2",
     "content":"作业内容，内容内容内容2222",
-    "imgUrl":"http://www.safphone.com:8806/files/img/11122.jpg"
+    "imgUrls":"/files/images/upload/14709771925805.png,/files/images/upload/14709771925803.png,/files/images/upload/14709771925111.png"
 }
-
+###以上imgUrls参数，每个图片用英文逗号隔开，如果只有一张图，后面就不要跟上逗号
 
 ### - 请求响应数据格式
 {"code":200,"message":"\u5e03\u7f6e\u4f5c\u4e1a\u6210\u529f"}
+
+
+##  15. 上传图片接口 ###
+    - URL：http://www.safphone.com:8806/teacherapi/teacher/uploadPic
+    - 请求类型：POST
+    
+    - 其他说明：
+### - 请求参数
+<table>
+<thead>
+<th>参数 </th><th> 参数名称</th><th> 允许为空</th><th> 参数说明</th>
+</thead>
+<tbody>
+<tr>
+<td>pic</td><td>图片文件file</td><td> N </td><td></td>
+</tr>
+
+</tbody>
+</table>
+
+
+### - URL样例
+    http://www.safphone.com:8806/teacherapi/teacher/uploadPic
+
+### - 请求响应数据格式
+{"code":200,"message":"\u4e0a\u4f20\u56fe\u7247\u6210\u529f","imgPath":"\/files\/images\/upload\/14709771925805.png"}
