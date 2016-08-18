@@ -447,13 +447,9 @@
 <td>studentId</td><td>学生ID</td><td> N </td><td></td>
 </tr>
 <tr>
-<td>subjectId</td><td>考评项目ID</td><td> N </td><td></td>
+<td>subjects</td><td>所有考评项目</td><td> N </td><td>具体参考下面的参数格式范例</td>
 </tr>
-<tr>
-<td>score</td><td>得分</td><td> N </td><td>1到5分，可以0.5分</td>
-</tr>
-<tr>
-<td>comment</td><td>评语文字内容</td><td> Y </td><td></td>
+<td>comment</td><td>评语文字内容</td><td> Y </td><td>对学生的总体评价</td>
 </tr>
 </tbody>
 </table>
@@ -464,10 +460,22 @@
 
 ### - 参数格式
 {
-    "studentId":1003,
-    "subjectId":5,
-    "score":3.5,
-    "comment":"这个娃娃还可以，就是有点爱睡觉"
+    "studentId":602027,
+    "subjects": [
+        {
+            "subjectId":1,
+            "score":2
+        },
+        {
+            "subjectId":2,
+            "score":1
+        },
+        {
+            "subjectId":3,
+            "score":5
+        }
+    ],
+    "comment":"对娃娃的总体评价测试1"
 }
 
 ### - 请求响应数据格式
