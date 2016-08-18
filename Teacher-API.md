@@ -539,7 +539,7 @@
 <td>studentIds</td><td>学生的ID</td><td> Y </td><td>部分选择的时候，格式是"1001,1003,1002",使用英文逗号,当classId也有值得时候会以studentIds为主</td>
 </tr>
 <tr>
-<td>title</td><td>作业标题</td><td> N </td><td></td>
+<td>title</td><td>作业标题</td><td> Y </td><td>注意可以为空</td>
 </tr>
 <tr>
 <td>content</td><td>作业文字内容</td><td> Y </td><td>当没有下载链接的时候可以为空，也可以两者都有值</td>
