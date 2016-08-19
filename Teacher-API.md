@@ -54,9 +54,9 @@
 
 ### - 参数格式
   {
-      "grant_type":"passoword"
+      "grant_type":"password",
       "phone": "18811881188", 
-      "password": "123456", 
+      "password": "123456"
   }
 
 ### - 请求响应数据格式
@@ -652,3 +652,73 @@
 ### - 请求响应数据格式
 {"code":200,"message":"\u83b7\u53d6\u6210\u7ee9\u5217\u8868\u6210\u529f","list":[{"studentId":"602025","studentNumber":null,"examinId":1006,"score":"20","avatar":null,"phone":"18323414793","classId":"601806","imei":"863879020004357","realName":null},{"studentId":"602025","studentNumber":null,"examinId":1006,"score":"99","avatar":null,"phone":"18323414793","classId":"601806","imei":"863879020004357","realName":null},{"studentId":"602023","studentNumber":null,"examinId":1006,"score":null,"avatar":null,"phone":"18323414793","classId":"601806","imei":"863879020001411","realName":null},{"studentId":"602019","studentNumber":null,"examinId":1006,"score":null,"avatar":null,"phone":"18323414793","classId":"601806","imei":"863879020002674","realName":null},{"studentId":"602027","studentNumber":null,"examinId":1006,"score":null,"avatar":null,"phone":"18323414793","classId":"601806","imei":"863879020002187","realName":null},{"studentId":"602021","studentNumber":null,"examinId":1006,"score":null,"avatar":null,"phone":"18323414793","classId":"601806","imei":"863879020002658","realName":null}]}
 
+##  17. 发送短信验证码接口 ###
+    - URL： http://www.safphone.com:8806/teacherapi/teacher/sendVerifyCode
+    
+    - 请求类型：GET
+    
+    - 其他说明：
+    
+### - 参数格式
+    phone=15023171479
+<table>
+<thead>
+<th>参数 </th><th> 参数名称</th>
+</thead>
+<tbody>
+<tr>
+<td>code</td><td> 响应码,见Code说明</td>
+</tr>
+<tr>
+<td>list</td><td> 消息列表集合，见**消息对象**说明</td>
+</tr>
+</tbody>
+</table>
+
+### - URL样例
+    http://www.safphone.com:8806/teacherapi/teacher/sendVerifyCode?phone=15023171479
+
+### - 请求响应数据格式
+{"code":200,"message":"\u53d1\u9001\u6210\u529f"}
+
+
+##  18. 修改密码 ###
+    - URL：http://www.safphone.com:8806/teacherapi/teacher/editPassword
+    
+    - 请求类型：POST
+    
+    - 其他说明：
+### - 请求参数
+<table>
+<thead>
+<th>参数 </th><th> 参数名称</th><th> 允许为空</th><th> 参数说明</th>
+</thead>
+<tbody>
+<tr>
+<td>phone</td><td>用户手机号</td><td> N </td><td></td>
+</tr>
+<tr>
+<td>code</td><td>收到的短信验证码</td><td> N </td><td></td>
+</tr>
+<td>newPassword</td><td>新的密码</td><td> N </td><td></td>
+</tr>
+</tr>
+<td>repeatNewPassword</td><td>重复新的密码</td><td> N </td><td></td>
+</tr>
+</tbody>
+</table>
+
+
+### - URL样例
+    http://www.safphone.com:8806/teacherapi/teacher/editPassword
+
+### - 参数格式
+{
+    "phone":"15023171479",
+    "code":"4003",
+    "newPassword":"111111",
+    "repeatNewPassword":"111111"
+}
+
+### - 请求响应数据格式
+{"code":200,"message":"\u5bc6\u7801\u4fee\u6539\u6210\u529f"}
