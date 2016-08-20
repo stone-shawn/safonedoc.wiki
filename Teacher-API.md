@@ -722,3 +722,30 @@
 
 ### - 请求响应数据格式
 {"code":200,"message":"\u5bc6\u7801\u4fee\u6539\u6210\u529f"}
+
+
+##  19. 获取考评接口 ###
+    - URL： http://www.safphone.com:8806/teacherapi/teacher/getEvaluation
+    
+    - 请求类型：GET
+    
+    - 其他说明：
+    
+### - 参数格式
+    studentId=602027
+<table>
+<thead>
+<th>参数 </th><th> 参数名称</th>
+</thead>
+<tbody>
+<tr>
+<td>studentId</td><td> 学生ID</td>
+</tr>
+</tbody>
+</table>
+
+### - URL样例
+    http://www.safphone.com:8806/teacherapi/teacher/getEvaluation?studentId=602027
+
+### - 请求响应数据格式
+{"code":200,"message":"\u83b7\u53d6\u8003\u8bc4\u6210\u529f","subjects":[{"id":"1042","subjectId":"3","subjectName":"\u624d\u827a","score":"5"},{"id":"1040","subjectId":"1","subjectName":"\u601d\u60f3\u54c1\u5fb7","score":"2"},{"id":"1041","subjectId":"2","subjectName":"\u4f53\u80b2\u8bfe\u5916","score":"1"}],"comment":"\u5bf9\u5a03\u5a03\u7684\u603b\u4f53\u8bc4\u4ef7\u6d4b\u8bd51"}
