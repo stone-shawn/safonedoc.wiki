@@ -749,3 +749,6 @@
 
 ### - 请求响应数据格式
 {"code":200,"message":"\u83b7\u53d6\u8003\u8bc4\u6210\u529f","subjects":[{"id":"1042","subjectId":"3","subjectName":"\u624d\u827a","score":"5"},{"id":"1040","subjectId":"1","subjectName":"\u601d\u60f3\u54c1\u5fb7","score":"2"},{"id":"1041","subjectId":"2","subjectName":"\u4f53\u80b2\u8bfe\u5916","score":"1"}],"comment":"\u5bf9\u5a03\u5a03\u7684\u603b\u4f53\u8bc4\u4ef7\u6d4b\u8bd51"}
+
+### - 如果之前没有评论，则返回：
+{"code":200,"message":"\u8bf7\u7ed9\u5b66\u751f\u505a\u8003\u8bc4","subjects":[{"subjectId":"1","name":"\u601d\u60f3\u54c1\u5fb7","score":null},{"subjectId":"2","name":"\u4f53\u80b2\u8bfe\u5916","score":null},{"subjectId":"3","name":"\u624d\u827a","score":null}],"comment":null}
