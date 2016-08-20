@@ -326,7 +326,7 @@
 <td>code</td><td> 响应码,见Code说明</td>
 </tr>
 <tr>
-<td>list</td><td> 消息列表集合，见**消息对象**说明</td>
+<td>list</td><td> </td>
 </tr>
 </tbody>
 </table>
@@ -335,7 +335,7 @@
     http://www.safphone.com:8806/teacherapi/student/getList?classId=601806&page=1&pageSize=2
 
 ### - 请求响应数据格式
-{"code":200,"message":"\u83b7\u53d6\u5b66\u751f\u6210\u529f","list":[{"studentId":"602027","avatar":null,"phone":"18323414793","schoolId":"601803","schoolName":"\u5185\u6c5f\u5c0f\u5b66","classId":"601806","className":"\u4e00\u5e74\u7ea7\u4e00\u73ed","imei":"863879020002187","realName":null},{"studentId":"602025","avatar":null,"phone":"18323414793","schoolId":"601803","schoolName":"\u5185\u6c5f\u5c0f\u5b66","classId":"601806","className":"\u4e00\u5e74\u7ea7\u4e00\u73ed","imei":"863879020004357","realName":null},{"studentId":"602023","avatar":null,"phone":"18323414793","schoolId":"601803","schoolName":"\u5185\u6c5f\u5c0f\u5b66","classId":"601806","className":"\u4e00\u5e74\u7ea7\u4e00\u73ed","imei":"863879020001411","realName":null},{"studentId":"602021","avatar":null,"phone":"18323414793","schoolId":"601803","schoolName":"\u5185\u6c5f\u5c0f\u5b66","classId":"601806","className":"\u4e00\u5e74\u7ea7\u4e00\u73ed","imei":"863879020002658","realName":null},{"studentId":"602019","avatar":null,"phone":"18323414793","schoolId":"601803","schoolName":"\u5185\u6c5f\u5c0f\u5b66","classId":"601806","className":"\u4e00\u5e74\u7ea7\u4e00\u73ed","imei":"863879020002674","realName":null},{"studentId":"602017","avatar":null,"phone":"18323414793","schoolId":"601803","schoolName":"\u5185\u6c5f\u5c0f\u5b66","classId":"601806","className":"\u4e00\u5e74\u7ea7\u4e00\u73ed","imei":"863879020003979","realName":null}]}
+{"code":200,"message":"\u83b7\u53d6\u5b66\u751f\u6210\u529f","list":[{"studentId":"602017","avatar":"http:\/\/www.safphone.com:8081\/photo\/20160616180854712.png","phone":"18323414793","schoolId":"601803","schoolName":"\u5185\u6c5f\u5c0f\u5b66","classId":"601806","className":"\u4e00\u5e74\u7ea7\u4e00\u73ed","imei":"863879020003979","realName":"\u5f20\u5c0f\u4e8c","avgScore":null},{"studentId":"602021","avatar":"","phone":"18323414793","schoolId":"601803","schoolName":"\u5185\u6c5f\u5c0f\u5b66","classId":"601806","className":"\u4e00\u5e74\u7ea7\u4e00\u73ed","imei":"863879020002658","realName":"\u5c0f\u660e","avgScore":null},{"studentId":"602025","avatar":"","phone":"18323414793","schoolId":"601803","schoolName":"\u5185\u6c5f\u5c0f\u5b66","classId":"601806","className":"\u4e00\u5e74\u7ea7\u4e00\u73ed","imei":"863879020004357","realName":"\u674e\u96f7","avgScore":null},{"studentId":"602019","avatar":"","phone":"18323414793","schoolId":"601803","schoolName":"\u5185\u6c5f\u5c0f\u5b66","classId":"601806","className":"\u4e00\u5e74\u7ea7\u4e00\u73ed","imei":"863879020002674","realName":"\u97e9\u6885\u6885","avgScore":null},{"studentId":"602023","avatar":"","phone":"18323414793","schoolId":"601803","schoolName":"\u5185\u6c5f\u5c0f\u5b66","classId":"601806","className":"\u4e00\u5e74\u7ea7\u4e00\u73ed","imei":"863879020001411","realName":"\u738b\u5c0f\u4e8c","avgScore":null},{"studentId":"602027","avatar":"","phone":"18323414793","schoolId":"601803","schoolName":"\u5185\u6c5f\u5c0f\u5b66","classId":"601806","className":"\u4e00\u5e74\u7ea7\u4e00\u73ed","imei":"863879020002187","realName":"\u9ec4\u6653\u660e","avgScore":"2.7"}]}
 
 
 ##  9. 班主任通过学生家长加入班级 ###
