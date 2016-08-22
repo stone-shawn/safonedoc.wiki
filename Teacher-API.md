@@ -202,23 +202,29 @@
     - 其他说明：
     
 ### - 参数格式
-    classId=601806state=finished&page=1&pageSize=5
+    classId=601806&state=finished&page=1&pageSize=10
 <table>
 <thead>
 <th>参数 </th><th> 参数名称</th>
 </thead>
 <tbody>
 <tr>
-<td>code</td><td> 响应码,见Code说明</td>
+<td>classId</td><td> 班级id</td>
 </tr>
 <tr>
-<td>list</td><td> 消息列表集合，见**消息对象**说明</td>
+<td>state</td><td> finished表示已经考完的考试</td>
+</tr>
+<tr>
+<td>page</td><td> 当前页</td>
+</tr>
+<tr>
+<td>pageSize</td><td> 每页显示多少条</td>
 </tr>
 </tbody>
 </table>
 
 ### - URL样例
-    http://www.safphone.com:8806/teacherapi/examin/items?classId=601806state=finished&page=1&pageSize=5
+    http://www.safphone.com:8806/teacherapi/examin/items?classId=601806&state=finished&page=1&pageSize=10
 
 ### - 请求响应数据格式
 {
