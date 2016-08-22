@@ -758,3 +758,25 @@
 
 ### - 如果之前没有评论，则返回：
 {"code":200,"message":"\u8bf7\u7ed9\u5b66\u751f\u505a\u8003\u8bc4","subjects":[{"subjectId":"1","name":"\u601d\u60f3\u54c1\u5fb7","score":null},{"subjectId":"2","name":"\u4f53\u80b2\u8bfe\u5916","score":null},{"subjectId":"3","name":"\u624d\u827a","score":null}],"comment":null}
+
+##  20. 获取进校离校时间接口 ###
+    - URL： http://www.safphone.com:8806/teacherapi/student/enterAndLeave
+    
+    - 请求类型：GET
+    
+    - 其他说明：
+    
+### - 参数格式
+    imei=3049270406&date=2016-07-13
+
+
+### - URL样例
+    http://www.safphone.com:8806/teacherapi/student/enterAndLeave?imei=3049270406&date=2016-07-13
+
+### - 请求响应数据格式
+{"code":200,"message":"\u83b7\u53d6\u5230\u6821\u548c\u79bb\u6821\u65f6\u95f4\u6210\u529f","enterTime":"2016-07-13 09:36:19","leaveTime":"2016-07-13 17:59:45"}
+### - 补充说明：如果enterTime和leaveTime为null 说明没有记录。
+
+
+
+
