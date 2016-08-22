@@ -195,14 +195,14 @@
 
 
  ##  5. 获取已完成的考试接口 ###
-    - URL：http://www.safphone.com:8806/teacherapi/examin/items?state=finished&page=3&pageSize=5
+    - URL：http://www.safphone.com:8806/teacherapi/examin/items
     
     - 请求类型：GET
     
     - 其他说明：
     
 ### - 参数格式
-    state=finish&page=1&pageSize=10
+    classId=601806state=finished&page=1&pageSize=5
 <table>
 <thead>
 <th>参数 </th><th> 参数名称</th>
@@ -218,7 +218,7 @@
 </table>
 
 ### - URL样例
-    http://www.safphone.com:8806/teacherapi/examin/items?state=finished&page=3&pageSize=5
+    http://www.safphone.com:8806/teacherapi/examin/items?classId=601806state=finished&page=1&pageSize=5
 
 ### - 请求响应数据格式
 {
