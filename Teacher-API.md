@@ -777,6 +777,40 @@
 {"code":200,"message":"\u83b7\u53d6\u5230\u6821\u548c\u79bb\u6821\u65f6\u95f4\u6210\u529f","enterTime":"2016-07-13 09:36:19","leaveTime":"2016-07-13 17:59:45"}
 ### - 补充说明：如果enterTime和leaveTime为null 说明没有记录。
 
+##  21. 注册家长到环信(只给祖兵使用) ###
+    - URL：http://127.0.0.1:8806/teacherapi/parent/registerToEase
+    
+    - 请求类型：POST
+    
+    - 其他说明：
+### - 请求参数
+<table>
+<thead>
+<th>参数 </th><th> 参数名称</th><th> 允许为空</th><th> 参数说明</th>
+</thead>
+<tbody>
+<tr>
+<td>phone</td><td>家长手机号</td><td> N </td><td></td>
+</tr>
+<tr>
+<td>password</td><td>密码</td><td> N </td><td></td>
+</tr>
+<td>nickName</td><td>家长的称呼</td><td> Y </td><td>可以为空</td>
+</tr>
+</tbody>
+</table>
 
 
+### - URL样例
+    http://127.0.0.1:8806/teacherapi/parent/registerToEase
+
+### - 参数格式
+{
+    "phone":"18888118888",
+    "password":"123456",
+    "nickName":"李明"
+}
+
+### - 请求响应数据格式
+{"code":200,"message":"\u6ce8\u518c\u5230\u73af\u4fe1\u6210\u529f"}
 
