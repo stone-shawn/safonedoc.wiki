@@ -814,3 +814,18 @@
 ### - 请求响应数据格式
 {"code":200,"message":"\u6ce8\u518c\u5230\u73af\u4fe1\u6210\u529f"}
 
+##  22. 获取教师资料接口 ###
+    - URL： http://www.safphone.com:8806/teacherapi/teacher/profile
+    
+    - 请求类型：GET
+    
+    - 其他说明：
+    
+### - 参数格式
+
+
+### - URL样例
+    http://www.safphone.com:8806/teacherapi/teacher/profile
+
+### - 请求响应数据格式
+{"code":200,"message":"\u83b7\u53d6\u6559\u5e08\u8d44\u6599\u6210\u529f","profile":{"teacherId":"1001","realName":"\u6d4b\u8bd5\u6559\u5e081","subject":"\u6570\u5b66","schoolId":"1","schoolName":"\u5185\u6c5f\u4e00\u4e2d"}}
