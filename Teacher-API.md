@@ -828,4 +828,5 @@
     http://www.safphone.com:8806/teacherapi/teacher/profile
 
 ### - 请求响应数据格式
-{"code":200,"message":"\u83b7\u53d6\u6559\u5e08\u8d44\u6599\u6210\u529f","profile":{"teacherId":"1001","realName":"\u6d4b\u8bd5\u6559\u5e081","subject":"\u6570\u5b66","schoolId":"1","schoolName":"\u5185\u6c5f\u4e00\u4e2d"}}
+{"code":200,"message":"\u83b7\u53d6\u6559\u5e08\u8d44\u6599\u6210\u529f","profile":{"teacherId":"1016","realName":"\u82cf\u4f1f","sex":"1","subject":"\u8bed\u6587","schoolId":"1002","schoolName":"\u5929\u53f0\u5c97\u5c0f\u5b66\u96c5\u5c45\u4e50\u5206\u6821"}}
+#### - sex字段，1表示男，2表示女，null表示未知
