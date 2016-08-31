@@ -832,7 +832,7 @@
 #### - sex字段，1表示男，2表示女，null表示未知，环信账号就是手机号phone
 
 
-##  23. 获取家长接口（目前的好友就是家长） ###
+##  23. 获取家长列表接口（目前的好友就是家长） ###
     - URL： http://www.safphone.com:8806/teacherapi/teacher/getFriends
     
     - 请求类型：GET
