@@ -840,10 +840,10 @@
     - 其他说明：
     
 ### - 参数格式
-
+    page=1&pageSize=10
 
 ### - URL样例
-    http://www.safphone.com:8806/teacherapi/teacher/getFriends
+    http://www.safphone.com:8806/teacherapi/teacher/getFriends?page=1&pageSize=10
 
 ### - 请求响应数据格式
 {"code":200,"message":"\u6210\u529f\u83b7\u53d6\u597d\u53cb","list":[{"phone":"13008319217","realName":null,"realPhone":"13008319217"}]}
