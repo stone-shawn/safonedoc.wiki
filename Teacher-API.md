@@ -846,5 +846,5 @@
     http://www.safphone.com:8806/teacherapi/teacher/getFriends
 
 ### - 请求响应数据格式
-{"code":200,"message":"\u6210\u529f\u83b7\u53d6\u597d\u53cb","list":[{"phone":"13008319217","realName":null}]}
-#### - phone也是环信账号
+{"code":200,"message":"\u6210\u529f\u83b7\u53d6\u597d\u53cb","list":[{"phone":"13008319217","realName":null,"realPhone":"13008319217"}]}
+#### - realPhone是家长的号码也是家长的环信账号，phone用于打电话
