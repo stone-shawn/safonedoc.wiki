@@ -602,6 +602,7 @@
 <tbody>
 <tr>
 <td>pic1</td><td>图片文件file1</td><td> N </td><td>至少第一张不能为空</td>
+</tr>
 <tr>
 <td>pic2</td><td>图片文件file2</td><td> Y </td><td>可以为空</td>
 </tr>
@@ -848,3 +849,68 @@
 ### - 请求响应数据格式
 {"code":200,"message":"\u6210\u529f\u83b7\u53d6\u597d\u53cb","list":[{"phone":"13008319217","realName":null,"realPhone":"13008319217"}]}
 #### - realPhone是家长的号码也是家长的环信账号，phone用于打电话
+
+
+##  24. 教师登陆状态下修改密码 ###
+    - URL：http://www.safphone.com:8806/teacherapi/teacher/updatePassword
+    
+    - 请求类型：POST
+    
+    - 其他说明：
+### - 请求参数
+<table>
+<thead>
+<th>参数 </th><th> 参数名称</th><th> 允许为空</th><th> 参数说明</th>
+</thead>
+<tbody>
+<tr>
+<td>oldPassword</td><td>旧密码</td><td> N </td><td></td>
+</tr>
+<tr>
+</tr>
+<td>newPassword</td><td>新的密码</td><td> N </td><td></td>
+</tr>
+</tr>
+<td>repeatNewPassword</td><td>重复新的密码</td><td> N </td><td></td>
+</tr>
+</tbody>
+</table>
+
+
+### - URL样例
+    http://www.safphone.com:8806/teacherapi/teacher/updatePassword
+
+### - 参数格式
+{
+    "oldPassword":"123456",
+    "newPassword":"111111",
+    "repeatNewPassword":"111111"
+}
+
+### - 请求响应数据格式
+{"code":200,"message":"\u5bc6\u7801\u4fee\u6539\u6210\u529f"}
+
+
+##  25. 上传头像图片接口 ###
+    - URL：http://www.safphone.com:8806/teacherapi/teacher/uploadAvatar
+    - 请求类型：POST
+    
+    - 其他说明：
+### - 请求参数
+<table>
+<thead>
+<th>参数 </th><th> 参数名称</th><th> 允许为空</th><th> 参数说明</th>
+</thead>
+<tbody>
+<tr>
+<td>avatar</td><td>图片文件</td><td> N </td><td></td>
+</tr>
+
+</tbody>
+</table>
+
+### - URL样例
+    http://www.safphone.com:8806/teacherapi/teacher/uploadAvatar
+
+### - 请求响应数据格式
+{"code":200,"message":"\u6210\u529f\u4e0a\u4f20","avatarPath":"http:\/\/www.safphone.com:8806\/files\/images\/upload\/14730659905541.png"}
