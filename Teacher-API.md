@@ -829,7 +829,7 @@
     http://www.safphone.com:8806/teacherapi/teacher/profile
 
 ### - 请求响应数据格式
-{"code":200,"message":"\u83b7\u53d6\u6559\u5e08\u8d44\u6599\u6210\u529f","profile":{"teacherId":"1101","realName":"\u8096\u78ca\u6d4b\u8bd51","phone":"13684087366","sex":"1","subject":"\u8bed\u6587","schoolId":"1002","schoolName":"\u5929\u53f0\u5c97\u5c0f\u5b66\u96c5\u5c45\u4e50\u5206\u6821"}}
+{"code":200,"message":"\u83b7\u53d6\u6559\u5e08\u8d44\u6599\u6210\u529f","profile":{"teacherId":"1101","realName":"\u8096\u78ca\u6d4b\u8bd51","phone":"13684087366","sex":"1","subject":"\u8bed\u6587","schoolId":"1002","schoolName":"\u5929\u53f0\u5c97\u5c0f\u5b66\u96c5\u5c45\u4e50\u5206\u6821","avatar":"http:\/\/www.safphone.com:8806\/files\/images\/upload\/14730659905541.png"}}
 #### - sex字段，1表示男，2表示女，null表示未知，环信账号就是手机号phone
 
 
