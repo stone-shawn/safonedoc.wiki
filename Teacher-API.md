@@ -870,7 +870,7 @@
 </tr>
 <td>newPassword</td><td>新的密码</td><td> N </td><td></td>
 </tr>
-</tr>
+<tr>
 <td>repeatNewPassword</td><td>重复新的密码</td><td> N </td><td></td>
 </tr>
 </tbody>
