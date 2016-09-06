@@ -833,8 +833,8 @@
 #### - sex字段，1表示男，2表示女，null表示未知，环信账号就是手机号phone
 
 
-##  23. 获取家长列表接口（目前的好友就是家长） ###
-    - URL： http://www.safphone.com:8806/teacherapi/teacher/getFriends
+##  23. 获取家长列表接口(用于家长列表打电话等功能界面上)###
+    - URL： http://www.safphone.com:8806/teacherapi/teacher/getParents
     
     - 请求类型：GET
     
@@ -844,7 +844,7 @@
     page=1&pageSize=10
 
 ### - URL样例
-    http://www.safphone.com:8806/teacherapi/teacher/getFriends?page=1&pageSize=10
+    http://www.safphone.com:8806/teacherapi/teacher/getParents?page=1&pageSize=10
 
 ### - 请求响应数据格式
 {"code":200,"message":"\u6210\u529f\u83b7\u53d6\u597d\u53cb","list":[{"phone":"13008319217","realName":null,"realPhone":"13008319217"}]}
@@ -948,4 +948,19 @@
 ### - 注意请使用webView来访问
 
 
+##  28. 获取好友列表接口###
+    - URL： http://www.safphone.com:8806/teacherapi/teacher/getFriends
+    
+    - 请求类型：GET
+    
+    - 其他说明：
+    
+### - 参数格式
+    page=1&pageSize=10
 
+### - URL样例
+    http://www.safphone.com:8806/teacherapi/teacher/getFriends?page=1&pageSize=10
+
+### - 请求响应数据格式
+{"code":200,"message":"\u6210\u529f\u83b7\u53d6\u597d\u53cb","list":[{"realName":"\u5468\u6770\u4f26","phone":"18081889988"}]}
+#### - phone是好友的号码也是好友的环信账号
