@@ -914,3 +914,38 @@
 
 ### - 请求响应数据格式
 {"code":200,"message":"\u6210\u529f\u4e0a\u4f20","avatarPath":"http:\/\/www.safphone.com:8806\/files\/images\/upload\/14730659905541.png"}
+
+
+##  26. Android版本接口 ###
+    - URL： http://www.safphone.com:8806/teacherapi/version/current
+    
+    - 请求类型：GET
+    
+    - 其他说明：
+    
+### - 参数格式
+
+
+### - URL样例
+    http://www.safphone.com:8806/teacherapi/version/current
+
+### - 请求响应数据格式
+{"code":200,"message":"\u83b7\u53d6\u7248\u672c\u6210\u529f","version":{"versionCode":"2","versionName":"1.0.2"}}
+
+##  27. Android版本更新内容 ###
+    - URL： http://www.safphone.com:8806/teacherapi/version/content
+    
+    - 请求类型：GET
+    
+    - 其他说明：
+    
+### - 参数格式
+
+
+### - URL样例
+    http://www.safphone.com:8806/teacherapi/version/content
+
+### - 注意请使用webView来访问
+
+
+
