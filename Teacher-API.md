@@ -69,6 +69,28 @@
     "refresh_token":"jaa9rxxt3jiseehs345k1068"
 }
 
+
+### - 请求响应数据格式
+{
+    "code":200,
+    "message":"\u83b7\u53d6token\u6210\u529f",
+    "access_token":"bzxxz07ybx8q4vgh86vp1068",
+    "expires_in":1537612890,
+    "token_type":"Bearer",
+    "refresh_token":"jaa9rxxt3jiseehs345k1068",
+    "permission":{
+        "mainRole":2,
+        "classAndRoles":[
+            {"role":"1","classId":"1027"},
+            {"role":"1","classId":"1024"},
+            {"role":"2","classId":"1022"}
+        ]
+    }
+}
+#### 返回结果多了permission字段，用于客户端做权限判断。
+#### 角色mainRole有四种，普通教师,班主任,年级主任,校长,值分别是整数：1,2,3,4
+#### 角色role有两种：普通教师,班主任，值分别是1,2，对应着班级classId
+
 ### 客户端保存access_token和refresh_token,并在其他需要的接口中将access_token放到header里 ###
     - Authorization: Bearer qweqweasdasd1231238shdgsdh
     - Connection: keep-alive
@@ -1000,30 +1022,3 @@
 {"code":200,"message":"\u6210\u529f\u4f5c\u4e1a\u5217\u8868","list":[{"id":"1720","title":null,"content":"Hlokhhhbvnn","images":["http:\/\/www.safphone.com:8806\/files\/images\/upload\/14744268537295.png","http:\/\/www.safphone.com:8806\/files\/images\/upload\/14744268537295.png"],"sendTime":""},{"id":"1700","title":null,"content":"\u5bb6\u5ead\u4f5c\u4e1a","images":[],"sendTime":""},{"id":"1600","title":null,"content":"Gig","images":[],"sendTime":""},{"id":"1540","title":null,"content":null,"images":["http:\/\/www.safphone.com:8806\/files\/images\/upload\/14727112103781.jpg"],"sendTime":""},{"id":"1480","title":null,"content":"\u4f60\u770b\u770b","images":[],"sendTime":""}]}
 #### - 注意这里sendTime暂时为空，后面来调
 
-
-##  31. 获取权限接口###
-    - URL：http://www.safphone.com:8806/teacherapi/teacher/permission
-    
-    - 请求类型：POST
-    
-    - 其他说明：
-    
-
-### - URL样例
-    http://www.safphone.com:8806/teacherapi/teacher/permission
-
-### - 请求响应数据格式
-{
-    "code":200,
-    "message":"\u6210\u529f\u83b7\u53d6\u6743\u9650",
-    "mainRole":2,
-    "classAndRoles":[
-        {"role":"1","classId":"1027"},
-        {"role":"1","classId":"1024"},
-        {"role":"2","classId":"1022"}
-    ]
-}
-
-#### 返回结果多了permission字段，用于客户端做权限判断。
-#### 角色mainRole有四种，普通教师,班主任,年级主任,校长,值分别是整数：1,2,3,4
-#### 角色role有两种：普通教师,班主任，值分别是1,2，对应着班级classId
