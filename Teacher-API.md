@@ -1022,3 +1022,21 @@
 {"code":200,"message":"\u6210\u529f\u4f5c\u4e1a\u5217\u8868","list":[{"id":"1720","title":null,"content":"Hlokhhhbvnn","images":["http:\/\/www.safphone.com:8806\/files\/images\/upload\/14744268537295.png","http:\/\/www.safphone.com:8806\/files\/images\/upload\/14744268537295.png"],"sendTime":""},{"id":"1700","title":null,"content":"\u5bb6\u5ead\u4f5c\u4e1a","images":[],"sendTime":""},{"id":"1600","title":null,"content":"Gig","images":[],"sendTime":""},{"id":"1540","title":null,"content":null,"images":["http:\/\/www.safphone.com:8806\/files\/images\/upload\/14727112103781.jpg"],"sendTime":""},{"id":"1480","title":null,"content":"\u4f60\u770b\u770b","images":[],"sendTime":""}]}
 #### - 注意这里sendTime暂时为空，后面来调
 
+
+##  31. 获取家长好友接口（祖兵使用）###
+    - URL： http://www.safphone.com:8806/teacherapi/parent/getFriends
+    
+    - 请求类型：GET
+    
+    - 其他说明：
+    
+### - 参数格式
+    phone=13637795254&page=1&pageSize=20
+
+### - URL样例
+    http://www.safphone.com:8806/teacherapi/parent/getFriends?phone=13637795254&page=1&pageSize=20
+
+### - 请求响应数据格式
+{"code":200,"message":"\u6210\u529f\u83b7\u53d6\u597d\u53cb","list":[{"teacherId":"1380","phone":"18166465622","name":"\u77f3\u5e06","sex":"1","avatar":null,"subject":"\u5386\u53f2"}]}
+
+
