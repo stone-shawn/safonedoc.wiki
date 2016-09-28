@@ -870,7 +870,7 @@
 
 ### - 请求响应数据格式
 {"code":200,"message":"\u6210\u529f\u83b7\u53d6\u597d\u53cb","list":[{"phone":"13008319217","realName":null,"realPhone":"13008319217"}]}
-#### - realPhone是家长的号码也是家长的环信账号，phone用于打电话
+#### - realPhone是家长的号码也是家长的环信账号，phone用于打电话,注意realName会显示XXX家长
 
 
 ##  24. 教师登陆状态下修改密码 ###
@@ -1038,5 +1038,23 @@
 
 ### - 请求响应数据格式
 {"code":200,"message":"\u6210\u529f\u83b7\u53d6\u597d\u53cb","list":[{"teacherId":"1380","phone":"18166465622","name":"\u77f3\u5e06","sex":"1","avatar":null,"subject":"\u5386\u53f2"}]}
+
+##  32. 获取考勤信息接口###
+    - URL： http://www.safphone.com:8806/teacherapi/checkin/day
+    
+    - 请求类型：GET
+    
+    - 其他说明：
+    
+### - 参数格式
+    ?date=2016-08-01&class_id=1001
+
+### - URL样例
+    http://www.safphone.com:8806/teacherapi/checkin/day?date=2016-08-01&class_id=1001
+
+### - 请求响应数据格式
+{"code":200,"message":"\u83b7\u53d6\u8fdf\u5230\u65e9\u9000\u7edf\u8ba1\u4fe1\u606f\u6210\u529f","date":"2016-08-01","totalCount":100,"lateCount":10,"earlyCount":6,"noRecord":2}
+#### - 注意：目前返回数据都是假数据，因为目前的后台迟到早退统计功能还没有完善好，客户端请先试用这些数据做显示
+
 
 
