@@ -863,10 +863,10 @@
     - 其他说明：
     
 ### - 参数格式
-    page=1&pageSize=10
-
+    page=1&pageSize=10&classId=1001
+#### - 注意：classId可以为空，为空的时候获取到教师所在班级的家长
 ### - URL样例
-    http://www.safphone.com:8806/teacherapi/teacher/getParents?page=1&pageSize=10
+    http://www.safphone.com:8806/teacherapi/teacher/getParents?page=1&pageSize=10&classId=1001
 
 ### - 请求响应数据格式
 {"code":200,"message":"\u6210\u529f\u83b7\u53d6\u597d\u53cb","list":[{"phone":"13008319217","realName":null,"realPhone":"13008319217"}]}
