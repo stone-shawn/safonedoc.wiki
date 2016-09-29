@@ -1047,10 +1047,10 @@
     - 其他说明：
     
 ### - 参数格式
-    ?date=2016-08-01&class_id=1001
+    ?date=2016-08-01&classId=1001
 #### class_id可以为空，当为空的时候获取到该教师所有班级的考勤情况
 ### - URL样例
-    http://www.safphone.com:8806/teacherapi/checkin/day?date=2016-08-01&class_id=1001
+    http://www.safphone.com:8806/teacherapi/checkin/day?date=2016-08-01&classId=1001
 
 ### - 请求响应数据格式
 {"code":200,"message":"\u6210\u529f\u83b7\u53d6\u73ed\u7ea7\u8fdf\u5230\u65e9\u9000\u7edf\u8ba1\u4fe1\u606f\u5217\u8868","list":[{"classId":"1302","className":"\u4e00\u5e74\u7ea7\u4e00\u73ed","date":"2016-08-01","totalCount":100,"lateCount":10,"earlyCount":6,"noRecord":2},{"classId":"1320","className":"\u4e00\u5e74\u7ea7\u4e8c\u73ed","date":"2016-08-01","totalCount":100,"lateCount":10,"earlyCount":6,"noRecord":2},{"classId":"1461","className":"\u516d\u5e74\u7ea71\u73ed","date":"2016-08-01","totalCount":100,"lateCount":10,"earlyCount":6,"noRecord":2},{"classId":"1560","className":"\u4e00\u5e74\u7ea7\u4e09\u73ed","date":"2016-08-01","totalCount":100,"lateCount":10,"earlyCount":6,"noRecord":2},{"classId":"1600","className":"\u4e00\u5e74\u7ea7\u56db\u73ed","date":"2016-08-01","totalCount":100,"lateCount":10,"earlyCount":6,"noRecord":2}]}
