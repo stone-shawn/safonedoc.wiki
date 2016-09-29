@@ -1065,9 +1065,9 @@
     - 其他说明：
     
 ### - 参数格式
-    ?classId=1320
+    ?classId=1320&page=1&pageSize=3
 ### - URL样例
-    http://www.safphone.com:8806/teacherapi/checkin/studentCards?classId=1320
+    http://www.safphone.com:8806/teacherapi/checkin/studentCards?classId=1320&page=1&pageSize=3
 
 ### - 请求响应数据格式
 {"code":200,"message":"\u6210\u529f\u83b7\u53d6\u73ed\u7ea7\u5b66\u751f\u5361\u5217\u8868","list":[{"studentId":"160000702","imei":"666666666666684","realName":"9","classId":"1320","className":"\u4e00\u5e74\u7ea7\u4e8c\u73ed","studentNumber":"26","avatar":""},{"studentId":"160000701","imei":"666666666666683","realName":"8","classId":"1320","className":"\u4e00\u5e74\u7ea7\u4e8c\u73ed","studentNumber":"25","avatar":""},{"studentId":"160000681","imei":"666666666666677","realName":"9","classId":"1320","className":"\u4e00\u5e74\u7ea7\u4e8c\u73ed","studentNumber":"19","avatar":""},{"studentId":"160000680","imei":"666666666666676","realName":"8","classId":"1320","className":"\u4e00\u5e74\u7ea7\u4e8c\u73ed","studentNumber":"18","avatar":""},{"studentId":"160000674","imei":"666666666666669","realName":"2","classId":"1320","className":"\u4e00\u5e74\u7ea7\u4e8c\u73ed","studentNumber":"12","avatar":""},{"studentId":"160000673","imei":"666666666666668","realName":"1","classId":"1320","className":"\u4e00\u5e74\u7ea7\u4e8c\u73ed","studentNumber":"11","avatar":""},{"studentId":"160000667","imei":"666666666666662","realName":"2","classId":"1320","className":"\u4e00\u5e74\u7ea7\u4e8c\u73ed","studentNumber":"12","avatar":""},{"studentId":"160000666","imei":"666666666666661","realName":"1","classId":"1320","className":"\u4e00\u5e74\u7ea7\u4e8c\u73ed","studentNumber":"11","avatar":""},{"studentId":"160000264","imei":"869884020021965","realName":"\u5434\u73ca\u96e8\u59d1","classId":"1320","className":"\u4e00\u5e74\u7ea7\u4e8c\u73ed","studentNumber":"0000000000567","avatar":"http:\/\/www.safphone.com:8081\/photo\/20160926141538604.jpg"}]}
