@@ -992,10 +992,11 @@
     - 其他说明：
     
 ### - 参数格式
-    page=1&pageSize=10
+    page=1&pageSize=10&classId=1001
+#### - classId可以为空
 
 ### - URL样例
-    http://www.safphone.com:8806/teacherapi/teacher/notices?page=1&pageSize=10
+    http://www.safphone.com:8806/teacherapi/teacher/notices?page=1&pageSize=10&classId=1001
 
 ### - 请求响应数据格式
 {"code":200,"message":"\u6210\u529f\u901a\u77e5\u5217\u8868","list":[{"id":"1671","content":null,"images":["http:\/\/www.safphone.com:8806\/files\/images\/upload\/14725265354047.jpg"],"sendTime":""},{"id":"1670","content":null,"images":["http:\/\/www.safphone.com:8806\/files\/images\/upload\/14725265134828.jpg"],"sendTime":""},{"id":"1666","content":null,"images":["http:\/\/www.safphone.com:8806\/files\/images\/upload\/14725259310141.jpg"],"sendTime":""},{"id":"1663","content":"\u4f60\u597d","images":[],"sendTime":""},{"id":"1661","content":null,"images":["http:\/\/www.safphone.com:8806\/files\/images\/upload\/14725244959516.jpg"],"sendTime":""},{"id":"1660","content":"\u4f60\u554a\u6211","images":["http:\/\/www.safphone.com:8806\/files\/images\/upload\/14725244580922.png"],"sendTime":""}]}
@@ -1009,10 +1010,11 @@
     - 其他说明：
     
 ### - 参数格式
-    page=1&pageSize=10
+    page=1&pageSize=10&classId=1001
+#### - classId可以为空
 
 ### - URL样例
-    http://www.safphone.com:8806/teacherapi/teacher/homeworks?page=1&pageSize=10
+    http://www.safphone.com:8806/teacherapi/teacher/homeworks?page=1&pageSize=10&classId=1001
 
 ### - 请求响应数据格式
 {"code":200,"message":"\u6210\u529f\u4f5c\u4e1a\u5217\u8868","list":[{"id":"1720","title":null,"content":"Hlokhhhbvnn","images":["http:\/\/www.safphone.com:8806\/files\/images\/upload\/14744268537295.png","http:\/\/www.safphone.com:8806\/files\/images\/upload\/14744268537295.png"],"sendTime":""},{"id":"1700","title":null,"content":"\u5bb6\u5ead\u4f5c\u4e1a","images":[],"sendTime":""},{"id":"1600","title":null,"content":"Gig","images":[],"sendTime":""},{"id":"1540","title":null,"content":null,"images":["http:\/\/www.safphone.com:8806\/files\/images\/upload\/14727112103781.jpg"],"sendTime":""},{"id":"1480","title":null,"content":"\u4f60\u770b\u770b","images":[],"sendTime":""}]}
