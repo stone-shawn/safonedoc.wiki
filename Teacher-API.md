@@ -952,22 +952,7 @@
     http://www.safphone.com:8806/teacherapi/version/current
 
 ### - 请求响应数据格式
-{"code":200,"message":"\u83b7\u53d6\u7248\u672c\u6210\u529f","version":{"versionCode":"2","versionName":"1.0.2"}}
-
-##  27. Android版本更新内容 ###
-    - URL： http://www.safphone.com:8806/teacherapi/version/content
-    
-    - 请求类型：GET
-    
-    - 其他说明：
-    
-### - 参数格式
-
-
-### - URL样例
-    http://www.safphone.com:8806/teacherapi/version/content
-
-### - 注意请使用webView来访问
+{"code":200,"message":"\u83b7\u53d6\u7248\u672c\u6210\u529f","downloadUrl":"http:\/\/www.safphone.com:8806\/download\/3.apk","releaseNote":"\u66f4\u65b0\u5185\u5bb9\r\n\r\n","version":3}
 
 
 ##  28. 获取好友列表接口###
