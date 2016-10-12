@@ -660,7 +660,8 @@
     - 其他说明：
     
 ### - 参数格式
-    examinId=1006&classId=601806&page=1&pageSize=5
+    examinId=1006&classId=601806&page=1&pageSize=5&keyword=小明
+#### -keyword可以为空
 <table>
 <thead>
 <th>参数 </th><th> 参数名称</th>
@@ -676,7 +677,7 @@
 </table>
 
 ### - URL样例
-    http://www.safphone.com:8806/teacherapi/examin/scores?examinId=1006&classId=601806&page=1&pageSize=5
+    http://www.safphone.com:8806/teacherapi/examin/scores?examinId=1006&classId=601806&page=1&pageSize=5&keyword=小明
 
 ### - 请求响应数据格式
 {"code":200,"message":"\u83b7\u53d6\u6210\u7ee9\u5217\u8868\u6210\u529f","list":[{"studentId":"602025","studentNumber":null,"examinId":1006,"score":"20","avatar":null,"phone":"18323414793","classId":"601806","imei":"863879020004357","realName":null},{"studentId":"602025","studentNumber":null,"examinId":1006,"score":"99","avatar":null,"phone":"18323414793","classId":"601806","imei":"863879020004357","realName":null},{"studentId":"602023","studentNumber":null,"examinId":1006,"score":null,"avatar":null,"phone":"18323414793","classId":"601806","imei":"863879020001411","realName":null},{"studentId":"602019","studentNumber":null,"examinId":1006,"score":null,"avatar":null,"phone":"18323414793","classId":"601806","imei":"863879020002674","realName":null},{"studentId":"602027","studentNumber":null,"examinId":1006,"score":null,"avatar":null,"phone":"18323414793","classId":"601806","imei":"863879020002187","realName":null},{"studentId":"602021","studentNumber":null,"examinId":1006,"score":null,"avatar":null,"phone":"18323414793","classId":"601806","imei":"863879020002658","realName":null}]}
