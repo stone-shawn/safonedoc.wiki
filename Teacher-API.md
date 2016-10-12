@@ -935,8 +935,11 @@
     http://www.safphone.com:8806/teacherapi/teacher/uploadAvatar
 
 ### - 请求响应数据格式
+<pre>
+    <code>
 {"code":200,"message":"\u6210\u529f\u4e0a\u4f20","avatarPath":"http:\/\/www.safphone.com:8806\/files\/images\/upload\/14730659905541.png"}
-
+    </code>
+</pre>
 
 ##  26. Android版本接口 ###
     - URL： http://www.safphone.com:8806/teacherapi/version/current
@@ -952,8 +955,11 @@
     http://www.safphone.com:8806/teacherapi/version/current
 
 ### - 请求响应数据格式
+<pre>
+    <code>
 {"code":200,"message":"\u83b7\u53d6\u7248\u672c\u6210\u529f","downloadUrl":"http:\/\/www.safphone.com:8806\/download\/3.apk","releaseNote":"\u66f4\u65b0\u5185\u5bb9","version":3}
-
+    </code>
+</pre>
 ##  28. 获取好友列表接口###
     - URL： http://www.safphone.com:8806/teacherapi/teacher/getFriends
     
