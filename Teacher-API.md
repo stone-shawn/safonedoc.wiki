@@ -952,8 +952,7 @@
     http://www.safphone.com:8806/teacherapi/version/current
 
 ### - 请求响应数据格式
-{"code":200,"message":"\u83b7\u53d6\u7248\u672c\u6210\u529f","downloadUrl":"http:\/\/www.safphone.com:8806\/download\/3.apk","releaseNote":"\u66f4\u65b0\u5185\u5bb9\r\n\r\n","version":3}
-
+{"code":200,"message":"\u83b7\u53d6\u7248\u672c\u6210\u529f","downloadUrl":"http:\/\/www.safphone.com:8806\/download\/3.apk","releaseNote":"\u66f4\u65b0\u5185\u5bb9","version":3}
 
 ##  28. 获取好友列表接口###
     - URL： http://www.safphone.com:8806/teacherapi/teacher/getFriends
