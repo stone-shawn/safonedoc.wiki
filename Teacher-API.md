@@ -962,7 +962,7 @@
     "code":200,
     "message":"\u83b7\u53d6\u7248\u672c\u6210\u529f",
     "downloadUrl":"http:\/\/www.safphone.com:8806\/download\/3.apk",
-    "releaseNote":"\u66f4\u65b0\u5185\u5bb9",
+    "releaseNoteUrl":"http:\/\/127.0.0.1:1026\/teacherapi\/version\/content",
     "version":3
 }
     </code>
