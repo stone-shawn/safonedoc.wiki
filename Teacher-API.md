@@ -1052,9 +1052,8 @@
     http://www.safphone.com:8806/teacherapi/checkin/day?date=2016-08-01&classId=1001
 
 ### - 请求响应数据格式
-{"code":200,"message":"\u6210\u529f\u83b7\u53d6\u73ed\u7ea7\u8fdf\u5230\u65e9\u9000\u7edf\u8ba1\u4fe1\u606f\u5217\u8868","list":[{"classId":"1302","className":"\u4e00\u5e74\u7ea7\u4e00\u73ed","date":"2016-08-01","totalCount":100,"lateCount":10,"earlyCount":6,"noRecord":2},{"classId":"1320","className":"\u4e00\u5e74\u7ea7\u4e8c\u73ed","date":"2016-08-01","totalCount":100,"lateCount":10,"earlyCount":6,"noRecord":2},{"classId":"1461","className":"\u516d\u5e74\u7ea71\u73ed","date":"2016-08-01","totalCount":100,"lateCount":10,"earlyCount":6,"noRecord":2},{"classId":"1560","className":"\u4e00\u5e74\u7ea7\u4e09\u73ed","date":"2016-08-01","totalCount":100,"lateCount":10,"earlyCount":6,"noRecord":2},{"classId":"1600","className":"\u4e00\u5e74\u7ea7\u56db\u73ed","date":"2016-08-01","totalCount":100,"lateCount":10,"earlyCount":6,"noRecord":2}]}
-#### - 注意：目前返回数据都是假数据，因为目前的后台迟到早退统计功能还没有完善好，客户端请先试用这些数据做显示
-
+{"code":200,"message":"\u6210\u529f\u83b7\u53d6\u73ed\u7ea7\u8fdf\u5230\u65e9\u9000\u7edf\u8ba1\u4fe1\u606f\u5217\u8868","list":[{"classId":"1320","className":"\u4e00\u5e74\u7ea7\u4e8c\u73ed","date":"2016-10-13","totalCount":"21","lateCount":2,"earlyCount":1,"noRecord":19,"virtalCount":0}]}
+#### - virtalCount是虚拟imei的数量
 
 ##  33. 获取班级学生卡列表接口###
     - URL： http://www.safphone.com:8806/teacherapi/checkin/studentCards
@@ -1102,3 +1101,20 @@
 ### - 请求响应数据格式
 {"code":200,"message":"\u6210\u529f\u83b7\u53d6\u5b66\u751f\u8fdb\u6821\u79bb\u6821\u65f6\u95f4\u5217\u8868","list":[{"date":"2016-09-23","enterTime":"2016-09-23 09:07:33","leaveTime":null},{"date":"2016-09-24","enterTime":null,"leaveTime":null},{"date":"2016-09-25","enterTime":null,"leaveTime":null},{"date":"2016-09-26","enterTime":null,"leaveTime":null},{"date":"2016-09-27","enterTime":null,"leaveTime":"2016-09-27 17:49:02"},{"date":"2016-09-28","enterTime":"2016-09-28 07:51:46","leaveTime":"2016-09-28 15:59:22"},{"date":"2016-09-29","enterTime":"2016-09-29 07:47:56","leaveTime":"2016-09-29 15:47:41"}]}
 
+
+
+##  36. 获取学生某一天的考勤记录###
+
+    - URL： http://www.safphone.com:8806/teacherapi/checkin/logs
+    
+    - 请求类型：GET
+    
+    - 其他说明：
+    
+### - 参数格式
+    ?imei=869884020022222&date=2016-10-18
+### - URL样例
+    http://www.safphone.com:8806/teacherapi/checkin/logs?imei=869884020022222&date=2016-10-18
+
+### - 请求响应数据格式
+{"code":500,"message":"\u6210\u529f\u83b7\u53d6\u8bb0\u5f55","list":[{"checkType":"1","checkTime":"2016-10-18 10:38:13"},{"checkType":"1","checkTime":"2016-10-18 14:15:50"},{"checkType":"1","checkTime":"2016-10-18 16:42:15"},{"checkType":"0","checkTime":"2016-10-18 16:42:55"},{"checkType":"1","checkTime":"2016-10-18 16:45:17"},{"checkType":"0","checkTime":"2016-10-18 16:46:49"}]}
