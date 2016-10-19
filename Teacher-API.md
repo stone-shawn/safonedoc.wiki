@@ -1083,7 +1083,7 @@
     http://www.safphone.com:8806/teacherapi/checkin/info?imei=1110992171&date=2016-9-29
 
 ### - 请求响应数据格式
-{"code":200,"message":"\u6210\u529f\u83b7\u53d6\u5b66\u751f\u8fdb\u6821\u79bb\u6821\u65f6\u95f4","enterTime":"2016-09-29 07:47:56","leaveTime":"2016-09-29 15:47:41"}
+{"code":200,"message":"\u6210\u529f\u83b7\u53d6\u5b66\u751f\u8fdb\u6821\u79bb\u6821\u65f6\u95f4","logs":[{"checkType":"1","checkTime":"2016-10-18 10:38:13"},{"checkType":"1","checkTime":"2016-10-18 14:15:50"},{"checkType":"1","checkTime":"2016-10-18 16:42:15"},{"checkType":"0","checkTime":"2016-10-18 16:42:55"},{"checkType":"1","checkTime":"2016-10-18 16:45:17"},{"checkType":"0","checkTime":"2016-10-18 16:46:49"}]}
 
 ##  35. 获取学生某时间段进校离校时间接口###
 
@@ -1099,9 +1099,7 @@
     http://www.safphone.com:8806/teacherapi/checkin/infoList?imei=1110992171&startDate=2016-9-23&endDate=2016-9-29
 
 ### - 请求响应数据格式
-{"code":200,"message":"\u6210\u529f\u83b7\u53d6\u5b66\u751f\u8fdb\u6821\u79bb\u6821\u65f6\u95f4\u5217\u8868","list":[{"date":"2016-09-23","enterTime":"2016-09-23 09:07:33","leaveTime":null},{"date":"2016-09-24","enterTime":null,"leaveTime":null},{"date":"2016-09-25","enterTime":null,"leaveTime":null},{"date":"2016-09-26","enterTime":null,"leaveTime":null},{"date":"2016-09-27","enterTime":null,"leaveTime":"2016-09-27 17:49:02"},{"date":"2016-09-28","enterTime":"2016-09-28 07:51:46","leaveTime":"2016-09-28 15:59:22"},{"date":"2016-09-29","enterTime":"2016-09-29 07:47:56","leaveTime":"2016-09-29 15:47:41"}]}
-
-
+{"code":200,"message":"\u6210\u529f\u83b7\u53d6\u5b66\u751f\u8fdb\u6821\u79bb\u6821\u65f6\u95f4\u5217\u8868","list":[{"date":"2016-10-15","logs":[]},{"date":"2016-10-16","logs":[]},{"date":"2016-10-17","logs":[]},{"date":"2016-10-18","logs":[{"checkType":"1","checkTime":"2016-10-18 10:38:13"},{"checkType":"1","checkTime":"2016-10-18 14:15:50"},{"checkType":"1","checkTime":"2016-10-18 16:42:15"},{"checkType":"0","checkTime":"2016-10-18 16:42:55"},{"checkType":"1","checkTime":"2016-10-18 16:45:17"},{"checkType":"0","checkTime":"2016-10-18 16:46:49"}]}]}
 
 ##  36. 获取学生某一天的考勤记录###
 
@@ -1117,4 +1115,4 @@
     http://www.safphone.com:8806/teacherapi/checkin/logs?imei=869884020022222&date=2016-10-18
 
 ### - 请求响应数据格式
-{"code":500,"message":"\u6210\u529f\u83b7\u53d6\u8bb0\u5f55","list":[{"checkType":"1","checkTime":"2016-10-18 10:38:13"},{"checkType":"1","checkTime":"2016-10-18 14:15:50"},{"checkType":"1","checkTime":"2016-10-18 16:42:15"},{"checkType":"0","checkTime":"2016-10-18 16:42:55"},{"checkType":"1","checkTime":"2016-10-18 16:45:17"},{"checkType":"0","checkTime":"2016-10-18 16:46:49"}]}
+{"code":200,"message":"\u6210\u529f\u83b7\u53d6\u8bb0\u5f55","list":[{"checkType":"1","checkTime":"2016-10-18 10:38:13"},{"checkType":"1","checkTime":"2016-10-18 14:15:50"},{"checkType":"1","checkTime":"2016-10-18 16:42:15"},{"checkType":"0","checkTime":"2016-10-18 16:42:55"},{"checkType":"1","checkTime":"2016-10-18 16:45:17"},{"checkType":"0","checkTime":"2016-10-18 16:46:49"}]}
