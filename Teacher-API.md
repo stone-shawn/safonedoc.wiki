@@ -1116,3 +1116,22 @@
 
 ### - 请求响应数据格式
 {"code":200,"message":"\u6210\u529f\u83b7\u53d6\u8bb0\u5f55","list":[{"checkType":"1","checkTime":"2016-10-18 10:38:13"},{"checkType":"1","checkTime":"2016-10-18 14:15:50"},{"checkType":"1","checkTime":"2016-10-18 16:42:15"},{"checkType":"0","checkTime":"2016-10-18 16:42:55"},{"checkType":"1","checkTime":"2016-10-18 16:45:17"},{"checkType":"0","checkTime":"2016-10-18 16:46:49"}]}
+
+
+##  37. 家长成为教师好友接口(祖兵本地调用)###
+
+    - URL： http://www.safphone.com:8806/teacherapi/parent/tobeTeacherFriend
+    
+    - 请求类型：GET
+    
+    - 其他说明：
+    
+### - 参数格式
+    ?parentId=1150
+### - URL样例
+    http://www.safphone.com:8806/teacherapi/parent/tobeTeacherFriend?parentId=1150
+
+### - 请求响应数据格式
+{"code":200,"message":"成功添加15个好友,如果是0或者成功好友数不对,说明班级可能没有老师或者远程添加环信好友出错,已记录日志"}
+
+#### -该接口调用后要等后台处理一会儿才会有新的好友
