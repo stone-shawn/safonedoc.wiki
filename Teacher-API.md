@@ -852,9 +852,15 @@
     http://www.safphone.com:8806/teacherapi/teacher/profile
 
 ### - 请求响应数据格式
-{"code":200,"message":"\u83b7\u53d6\u6559\u5e08\u8d44\u6599\u6210\u529f","profile":{"teacherId":"1101","realName":"\u8096\u78ca\u6d4b\u8bd51","phone":"13684087366","sex":"1","subject":"\u8bed\u6587","schoolId":"1002","schoolName":"\u5929\u53f0\u5c97\u5c0f\u5b66\u96c5\u5c45\u4e50\u5206\u6821","avatar":"http:\/\/www.safphone.com:8806\/files\/images\/upload\/14730659905541.png"}}
+<p>
+    <pre>
+{"code":200,"message":"获取教师资料成功",
+"profile":{"teacherId":"1480","realName":"陈平平","phone":"13883816654","sex":null,"subject":"语文","schoolId":"1082","schoolName":"赤足小学","avatar":"http:\/\/www.safphone.com:8806\/files\/images\/upload\/14766977608233_1480_.jpg",
+"classes":["六年级1班","一年级三班","一年级四班","一年级一班","一年级二班"]
+}}
+    </pre>
+</p>
 #### - sex字段，1表示男，2表示女，null表示未知，环信账号就是手机号phone
-
 
 ##  23. 获取家长列表接口(用于家长列表打电话等功能界面上)###
     - URL： http://www.safphone.com:8806/teacherapi/teacher/getParents
