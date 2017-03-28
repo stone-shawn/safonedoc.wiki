@@ -172,7 +172,7 @@
 ##  5. 获取专家用户接口 ###
     - URL：http://121.40.76.214:1118/api/user/getExperts
     
-    - 请求类型：POST
+    - 请求类型：GET
     - Content-Type:application/json;charset=utf-8
 
     - 其他说明：
